@@ -1,0 +1,79 @@
+{
+  "data_kind": "SIMULATION_ONLY_NOT_REAL_A_SHARE_RESULTS",
+  "input_rows": 639,
+  "grid_rows": 640,
+  "calendar_dates": 80,
+  "symbols": 8,
+  "factor_source_sha256": "307bfd9cd9c194ba9c8faa9197a791cfb1c0550c40916f88a5c5dbb6ba4f90b1",
+  "input_sha256": "e9f79110d3ad473eaac2fed48797ef4bf25e6c1fa1785dce6791c8a1c0cb83bd",
+  "horizon": 20,
+  "min_n": 5,
+  "sample_policy": "same date, all three fixed scores and future label jointly finite",
+  "future_label_nonmissing_rows": 427,
+  "evaluation_common_rows": 223,
+  "ic_rows": 240,
+  "valid_ic_rows": 120,
+  "valid_ic_dates": 40,
+  "nonoverlap_dates": [
+    "2024-01-30",
+    "2024-02-27"
+  ],
+  "snapshot_date": "2024-03-25",
+  "snapshot_common_n": 7,
+  "quintile_status_counts": {
+    "insufficient_n": 120,
+    "ok": 111,
+    "fewer_than_five_quantile_bins": 8,
+    "insufficient_unique_values": 1
+  },
+  "quintile_available_dates_by_factor": {
+    "mom20": 39,
+    "vol20": 40,
+    "turn20": 32
+  },
+  "common_quintile_n_dates": 31,
+  "common_quintile_sample_note": "Intersection of dates where every factor forms five actual quantile bins; not selected by return performance",
+  "formal_split_usable_pairs": {
+    "development": 0,
+    "validation": 0,
+    "test": 0
+  },
+  "icir_ddof": 1,
+  "icir_annualized": false,
+  "p_values": {
+    "n": 5,
+    "sum_d_squared": 4.0,
+    "rank_ic": 0.7999999999999999,
+    "scipy_p_value_approx": 0.10408803866182788,
+    "permutations": 120,
+    "extreme_permutations_two_sided": 16,
+    "exact_permutation_p_two_sided": 0.13333333333333333,
+    "permutation_assumption": "Classroom null: return labels are exchangeable across these five stocks; not a real-market independence claim",
+    "plus_one_correction": false,
+    "p_value_note": "Exhaustive 120 permutations; SciPy default is approximate for this small sample"
+  },
+  "inference_note": "Daily 20-session labels overlap; no naive t-test or independent-date confidence interval. Two predeclared nonoverlapping observations are too few for inference.",
+  "checks": {
+    "manual_rank_ic_0_8": true,
+    "exhaustive_permutation_16_of_120": true,
+    "ties_use_average_ranks": true,
+    "constant_factor_and_label_undefined": true,
+    "missing_pairs_and_min_n": true,
+    "zero_sd_icir_is_missing": true,
+    "last_twenty_labels_missing": true,
+    "future_gap_propagates_without_fill": true,
+    "future_shift_stays_within_stock": true,
+    "same_pair_sample_for_all_factors": true,
+    "quintile_counts_match_common_sample": true,
+    "tied_values_not_split_arbitrarily": true,
+    "fixed_splits_purge_cross_boundary_labels": true,
+    "insufficient_formal_splits_reported": true,
+    "icir_stability_arrays_match_statistics": true,
+    "future_changes_preserve_past_factors": true,
+    "nonoverlap_grid_predeclared": true,
+    "complete_unique_640_row_grid": true,
+    "common_quintile_calendar_is_rule_intersection": true
+  },
+  "pandas_version": "2.2.3",
+  "scipy_version": "1.15.3"
+}

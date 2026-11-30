@@ -1,0 +1,38 @@
+{
+  "chapter": 1,
+  "mode": "snapshot",
+  "notebook": "notebooks/ch01.snapshot.ipynb",
+  "original_cells": 5,
+  "executed_cells": 5,
+  "markdown_python_snippets_executed": 1,
+  "cpp_snippet_status": "source included; not recompiled this run",
+  "figures": 5,
+  "errors": [],
+  "mapping": [
+    {
+      "original_index": 4,
+      "executed_index": 3,
+      "source_sha256": "b7f6b985ad3046e210572de028174e2d9664ff4e8d436d376ebb84915efa3e8c"
+    },
+    {
+      "original_index": 19,
+      "executed_index": 6,
+      "source_sha256": "0b3740186507769858f8017fe3a875cd470d180daafcd444a289e889248c264a"
+    },
+    {
+      "original_index": 26,
+      "executed_index": 9,
+      "source_sha256": "dd551275b8feb0f46fe5d98493ed2d21872339e371c1fc6b8f158518ca153b55"
+    },
+    {
+      "original_index": 29,
+      "executed_index": 12,
+      "source_sha256": "08ed126ff0576c125d48c9a375b3b642476b50c6c573a06487b4656a17ecb0b4"
+    },
+    {
+      "original_index": 33,
+      "executed_index": 15,
+      "source_sha256": "7e62a0943b88a722bccebfa14ff69e32a939fd598ddd1b8ebc245867176bf062"
+    }
+  ]
+}

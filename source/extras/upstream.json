@@ -1,0 +1,41 @@
+{
+  "repository": "ThreshoLdnnis/Quant-for-babies",
+  "commit": "d509024922291ae07aa28718e5a63aa3cc0f7207",
+  "files": [
+    {
+      "path": "extras/lecture-01/index.html",
+      "git_blob_sha": "3c636c2831fe68fdb32f43ffcd4a18d6a9d735f5",
+      "bytes": 82559
+    },
+    {
+      "path": "extras/lecture-01/lecture-notes.md",
+      "git_blob_sha": "bb5c4fc792e9683031dde5e9a532552b4df81276",
+      "bytes": 26552
+    },
+    {
+      "path": "extras/lecture-02/index.html",
+      "git_blob_sha": "05c3220e98b1bed6e16e2ab66720b3861cf0fe89",
+      "bytes": 225151
+    },
+    {
+      "path": "extras/lecture-02/README.md",
+      "git_blob_sha": "4163a0496a66deb7188718927f882274446a1910",
+      "bytes": 5736
+    },
+    {
+      "path": "extras/lecture-02/lab.py",
+      "git_blob_sha": "00a6efbd79ebf06e532df6e8703c4106a2a18695",
+      "bytes": 16651
+    },
+    {
+      "path": "extras/lecture-02/collect_akshare.py",
+      "git_blob_sha": "ca037af5ff0851f26829bc27550daa0b9b3e6fd3",
+      "bytes": 3180
+    },
+    {
+      "path": "extras/lecture-02/requirements.txt",
+      "git_blob_sha": "677a16f64470ade4467d299bc87982230194dfa3",
+      "bytes": 15
+    }
+  ]
+}

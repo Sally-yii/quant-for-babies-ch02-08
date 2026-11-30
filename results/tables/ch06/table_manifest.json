@@ -1,0 +1,89 @@
+[
+  {
+    "cell": 5,
+    "variable": "prices",
+    "path": "results/tables/ch06/cell005_prices.csv",
+    "shape": [
+      774,
+      10
+    ],
+    "sha256": "c8e784aa8c0fe96feeb329b8112fb429e85783a9a9e3094e7d674f1cd33d5e1f"
+  },
+  {
+    "cell": 5,
+    "variable": "returns",
+    "path": "results/tables/ch06/cell005_returns.csv",
+    "shape": [
+      773,
+      10
+    ],
+    "sha256": "f053350d676163ebac943ef84583370f5f2205372eaecbe117bd8529d5239534"
+  },
+  {
+    "cell": 5,
+    "variable": "api_tail",
+    "path": "results/tables/ch06/cell005_api_tail.csv",
+    "shape": [
+      1,
+      6
+    ],
+    "sha256": "a27d0b1b0f848231eba921728acd14248acb1484ba58f629f779646f5ea0695a"
+  },
+  {
+    "cell": 5,
+    "variable": "metrics",
+    "path": "results/tables/ch06/cell005_metrics.csv",
+    "shape": [
+      10,
+      3
+    ],
+    "sha256": "8af35577fe392b9054e2fe79a35f7eb2a4189e862b0046c9ad93c7f3c1f550b7"
+  },
+  {
+    "cell": 5,
+    "variable": "summary",
+    "path": "results/tables/ch06/cell005_summary.csv",
+    "shape": [
+      10,
+      3
+    ],
+    "sha256": "0cd6f4ba63c81c0759a512539889cf0e022357db7747249f8d2ec375a6551ca8"
+  },
+  {
+    "cell": 7,
+    "variable": "row",
+    "path": "results/tables/ch06/cell007_row.csv",
+    "shape": [
+      3
+    ],
+    "sha256": "4e1ddd06ecdac5e9f512f770df7ec70ed47715a5cdad57543733b928265b740b"
+  },
+  {
+    "cell": 9,
+    "variable": "MARKET",
+    "path": "results/tables/ch06/cell009_MARKET.csv",
+    "shape": [
+      773
+    ],
+    "sha256": "d2abaa7d5487fdf1d618c3fc194a6edaacc454f79df47e825d7824b7b7972d7b"
+  },
+  {
+    "cell": 9,
+    "variable": "stock",
+    "path": "results/tables/ch06/cell009_stock.csv",
+    "shape": [
+      773
+    ],
+    "sha256": "5f24bfc47cb48c1fdfa9a7a5db5111130f64539e4e0fe463a46ad420c2fcde06"
+  },
+  {
+    "cell": 9,
+    "variable": "beta_df",
+    "path": "results/tables/ch06/cell009_beta_df.csv",
+    "shape": [
+      9,
+      2
+    ],
+    "sha256": "cd6dcd8ee8a132bc642b56093ad2db55a99596f7eace4df1dba0a90a285b0b8f"
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "cell": 17,
+    "language": "cpp",
+    "source": "#include <iostream>\n#include <vector>\n#include <numeric>\n\nstd::vector<double> moving_average(const std::vector<double>& prices, int window) {\n    std::vector<double> result;\n    for (size_t i = window - 1; i < prices.size(); ++i) {\n        double sum = std::accumulate(prices.begin() + i - window + 1, \n                                      prices.begin() + i + 1, 0.0);\n        result.push_back(sum / window);\n    }\n    return result;\n}\n// 还需要手动读取数据、处理文件格式...大约 50+ 行代码\n"
+  },
+  {
+    "cell": 17,
+    "language": "python",
+    "source": "df['MA5'] = df['Close'].rolling(5).mean()\n"
+  }
+]

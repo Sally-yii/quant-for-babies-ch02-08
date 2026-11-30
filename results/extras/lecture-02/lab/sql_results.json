@@ -1,0 +1,590 @@
+{
+  "select": [
+    {
+      "symbol": "SIM001",
+      "trade_date": "2024-01-10",
+      "close": 10.33,
+      "volume": 10600
+    },
+    {
+      "symbol": "SIM001",
+      "trade_date": "2024-01-12",
+      "close": 10.51,
+      "volume": 10800
+    },
+    {
+      "symbol": "SIM001",
+      "trade_date": "2024-01-15",
+      "close": 10.6,
+      "volume": 10900
+    },
+    {
+      "symbol": "SIM001",
+      "trade_date": "2024-01-16",
+      "close": 10.54,
+      "volume": 11000
+    },
+    {
+      "symbol": "SIM001",
+      "trade_date": "2024-01-17",
+      "close": 10.63,
+      "volume": 11100
+    }
+  ],
+  "aggregate": [
+    {
+      "symbol": "SIM001",
+      "n_bars": 36,
+      "avg_close": 11.2208333333,
+      "total_amount": 4893509.0
+    },
+    {
+      "symbol": "SIM002",
+      "n_bars": 37,
+      "avg_close": 21.2024324324,
+      "total_amount": 11012072.0
+    }
+  ],
+  "left_join": [
+    {
+      "symbol": "SIM001",
+      "name": "模拟甲",
+      "n_bars": 36
+    },
+    {
+      "symbol": "SIM002",
+      "name": "模拟乙",
+      "n_bars": 37
+    },
+    {
+      "symbol": "SIM003",
+      "name": "模拟待研究证券（无行情）",
+      "n_bars": 0
+    }
+  ],
+  "lag": [
+    {
+      "symbol": "SIM001",
+      "trade_date": "2024-01-02",
+      "close": 9.94,
+      "prev_close": null,
+      "return_observed": null
+    },
+    {
+      "symbol": "SIM001",
+      "trade_date": "2024-01-03",
+      "close": 10.03,
+      "prev_close": 9.94,
+      "return_observed": 0.009054326
+    },
+    {
+      "symbol": "SIM001",
+      "trade_date": "2024-01-04",
+      "close": 10.12,
+      "prev_close": 10.03,
+      "return_observed": 0.0089730808
+    },
+    {
+      "symbol": "SIM001",
+      "trade_date": "2024-01-05",
+      "close": 10.21,
+      "prev_close": 10.12,
+      "return_observed": 0.0088932806
+    },
+    {
+      "symbol": "SIM001",
+      "trade_date": "2024-01-08",
+      "close": 10.3,
+      "prev_close": 10.21,
+      "return_observed": 0.0088148874
+    },
+    {
+      "symbol": "SIM001",
+      "trade_date": "2024-01-09",
+      "close": 10.24,
+      "prev_close": 10.3,
+      "return_observed": -0.0058252427
+    },
+    {
+      "symbol": "SIM001",
+      "trade_date": "2024-01-10",
+      "close": 10.33,
+      "prev_close": 10.24,
+      "return_observed": 0.0087890625
+    },
+    {
+      "symbol": "SIM001",
+      "trade_date": "2024-01-12",
+      "close": 10.51,
+      "prev_close": 10.33,
+      "return_observed": 0.0174249758
+    },
+    {
+      "symbol": "SIM001",
+      "trade_date": "2024-01-15",
+      "close": 10.6,
+      "prev_close": 10.51,
+      "return_observed": 0.0085632731
+    },
+    {
+      "symbol": "SIM001",
+      "trade_date": "2024-01-16",
+      "close": 10.54,
+      "prev_close": 10.6,
+      "return_observed": -0.0056603774
+    },
+    {
+      "symbol": "SIM001",
+      "trade_date": "2024-01-17",
+      "close": 10.63,
+      "prev_close": 10.54,
+      "return_observed": 0.0085388994
+    },
+    {
+      "symbol": "SIM001",
+      "trade_date": "2024-01-23",
+      "close": 10.84,
+      "prev_close": 10.63,
+      "return_observed": 0.0197554092
+    },
+    {
+      "symbol": "SIM001",
+      "trade_date": "2024-01-24",
+      "close": 10.93,
+      "prev_close": 10.84,
+      "return_observed": 0.008302583
+    },
+    {
+      "symbol": "SIM001",
+      "trade_date": "2024-01-25",
+      "close": 11.02,
+      "prev_close": 10.93,
+      "return_observed": 0.0082342177
+    },
+    {
+      "symbol": "SIM001",
+      "trade_date": "2024-01-26",
+      "close": 11.11,
+      "prev_close": 11.02,
+      "return_observed": 0.0081669691
+    },
+    {
+      "symbol": "SIM001",
+      "trade_date": "2024-01-29",
+      "close": 11.2,
+      "prev_close": 11.11,
+      "return_observed": 0.0081008101
+    },
+    {
+      "symbol": "SIM001",
+      "trade_date": "2024-01-30",
+      "close": 11.14,
+      "prev_close": 11.2,
+      "return_observed": -0.0053571429
+    },
+    {
+      "symbol": "SIM001",
+      "trade_date": "2024-01-31",
+      "close": 11.23,
+      "prev_close": 11.14,
+      "return_observed": 0.0080789946
+    },
+    {
+      "symbol": "SIM001",
+      "trade_date": "2024-02-01",
+      "close": 11.32,
+      "prev_close": 11.23,
+      "return_observed": 0.0080142476
+    },
+    {
+      "symbol": "SIM001",
+      "trade_date": "2024-02-02",
+      "close": 11.41,
+      "prev_close": 11.32,
+      "return_observed": 0.00795053
+    },
+    {
+      "symbol": "SIM001",
+      "trade_date": "2024-02-05",
+      "close": 11.5,
+      "prev_close": 11.41,
+      "return_observed": 0.0078878177
+    },
+    {
+      "symbol": "SIM001",
+      "trade_date": "2024-02-06",
+      "close": 11.44,
+      "prev_close": 11.5,
+      "return_observed": -0.0052173913
+    },
+    {
+      "symbol": "SIM001",
+      "trade_date": "2024-02-07",
+      "close": 11.53,
+      "prev_close": 11.44,
+      "return_observed": 0.0078671329
+    },
+    {
+      "symbol": "SIM001",
+      "trade_date": "2024-02-08",
+      "close": 11.62,
+      "prev_close": 11.53,
+      "return_observed": 0.0078057242
+    },
+    {
+      "symbol": "SIM001",
+      "trade_date": "2024-02-09",
+      "close": 11.71,
+      "prev_close": 11.62,
+      "return_observed": 0.0077452668
+    },
+    {
+      "symbol": "SIM001",
+      "trade_date": "2024-02-12",
+      "close": 11.8,
+      "prev_close": 11.71,
+      "return_observed": 0.0076857387
+    },
+    {
+      "symbol": "SIM001",
+      "trade_date": "2024-02-13",
+      "close": 11.74,
+      "prev_close": 11.8,
+      "return_observed": -0.0050847458
+    },
+    {
+      "symbol": "SIM001",
+      "trade_date": "2024-02-14",
+      "close": 11.83,
+      "prev_close": 11.74,
+      "return_observed": 0.0076660988
+    },
+    {
+      "symbol": "SIM001",
+      "trade_date": "2024-02-15",
+      "close": 11.92,
+      "prev_close": 11.83,
+      "return_observed": 0.0076077768
+    },
+    {
+      "symbol": "SIM001",
+      "trade_date": "2024-02-16",
+      "close": 12.01,
+      "prev_close": 11.92,
+      "return_observed": 0.0075503356
+    },
+    {
+      "symbol": "SIM001",
+      "trade_date": "2024-02-19",
+      "close": 12.1,
+      "prev_close": 12.01,
+      "return_observed": 0.0074937552
+    },
+    {
+      "symbol": "SIM001",
+      "trade_date": "2024-02-20",
+      "close": 12.04,
+      "prev_close": 12.1,
+      "return_observed": -0.0049586777
+    },
+    {
+      "symbol": "SIM001",
+      "trade_date": "2024-02-21",
+      "close": 12.13,
+      "prev_close": 12.04,
+      "return_observed": 0.0074750831
+    },
+    {
+      "symbol": "SIM001",
+      "trade_date": "2024-02-22",
+      "close": 12.22,
+      "prev_close": 12.13,
+      "return_observed": 0.0074196208
+    },
+    {
+      "symbol": "SIM001",
+      "trade_date": "2024-02-23",
+      "close": 12.31,
+      "prev_close": 12.22,
+      "return_observed": 0.0073649755
+    },
+    {
+      "symbol": "SIM001",
+      "trade_date": "2024-02-26",
+      "close": 12.4,
+      "prev_close": 12.31,
+      "return_observed": 0.0073111292
+    },
+    {
+      "symbol": "SIM002",
+      "trade_date": "2024-01-02",
+      "close": 19.94,
+      "prev_close": null,
+      "return_observed": null
+    },
+    {
+      "symbol": "SIM002",
+      "trade_date": "2024-01-03",
+      "close": 20.03,
+      "prev_close": 19.94,
+      "return_observed": 0.0045135406
+    },
+    {
+      "symbol": "SIM002",
+      "trade_date": "2024-01-04",
+      "close": 20.12,
+      "prev_close": 20.03,
+      "return_observed": 0.0044932601
+    },
+    {
+      "symbol": "SIM002",
+      "trade_date": "2024-01-05",
+      "close": 20.21,
+      "prev_close": 20.12,
+      "return_observed": 0.004473161
+    },
+    {
+      "symbol": "SIM002",
+      "trade_date": "2024-01-08",
+      "close": 20.3,
+      "prev_close": 20.21,
+      "return_observed": 0.004453241
+    },
+    {
+      "symbol": "SIM002",
+      "trade_date": "2024-01-09",
+      "close": 20.24,
+      "prev_close": 20.3,
+      "return_observed": -0.002955665
+    },
+    {
+      "symbol": "SIM002",
+      "trade_date": "2024-01-10",
+      "close": 20.33,
+      "prev_close": 20.24,
+      "return_observed": 0.0044466403
+    },
+    {
+      "symbol": "SIM002",
+      "trade_date": "2024-01-11",
+      "close": 20.42,
+      "prev_close": 20.33,
+      "return_observed": 0.0044269552
+    },
+    {
+      "symbol": "SIM002",
+      "trade_date": "2024-01-12",
+      "close": 20.51,
+      "prev_close": 20.42,
+      "return_observed": 0.0044074437
+    },
+    {
+      "symbol": "SIM002",
+      "trade_date": "2024-01-15",
+      "close": 20.6,
+      "prev_close": 20.51,
+      "return_observed": 0.0043881034
+    },
+    {
+      "symbol": "SIM002",
+      "trade_date": "2024-01-17",
+      "close": 20.63,
+      "prev_close": 20.6,
+      "return_observed": 0.0014563107
+    },
+    {
+      "symbol": "SIM002",
+      "trade_date": "2024-01-18",
+      "close": 20.72,
+      "prev_close": 20.63,
+      "return_observed": 0.0043625788
+    },
+    {
+      "symbol": "SIM002",
+      "trade_date": "2024-01-19",
+      "close": 20.81,
+      "prev_close": 20.72,
+      "return_observed": 0.0043436293
+    },
+    {
+      "symbol": "SIM002",
+      "trade_date": "2024-01-22",
+      "close": 20.9,
+      "prev_close": 20.81,
+      "return_observed": 0.0043248438
+    },
+    {
+      "symbol": "SIM002",
+      "trade_date": "2024-01-25",
+      "close": 21.02,
+      "prev_close": 20.9,
+      "return_observed": 0.0057416268
+    },
+    {
+      "symbol": "SIM002",
+      "trade_date": "2024-01-26",
+      "close": 21.11,
+      "prev_close": 21.02,
+      "return_observed": 0.0042816365
+    },
+    {
+      "symbol": "SIM002",
+      "trade_date": "2024-01-29",
+      "close": 21.2,
+      "prev_close": 21.11,
+      "return_observed": 0.0042633823
+    },
+    {
+      "symbol": "SIM002",
+      "trade_date": "2024-01-30",
+      "close": 21.14,
+      "prev_close": 21.2,
+      "return_observed": -0.0028301887
+    },
+    {
+      "symbol": "SIM002",
+      "trade_date": "2024-01-31",
+      "close": 21.23,
+      "prev_close": 21.14,
+      "return_observed": 0.0042573321
+    },
+    {
+      "symbol": "SIM002",
+      "trade_date": "2024-02-01",
+      "close": 21.32,
+      "prev_close": 21.23,
+      "return_observed": 0.004239284
+    },
+    {
+      "symbol": "SIM002",
+      "trade_date": "2024-02-02",
+      "close": 21.41,
+      "prev_close": 21.32,
+      "return_observed": 0.0042213884
+    },
+    {
+      "symbol": "SIM002",
+      "trade_date": "2024-02-05",
+      "close": 21.5,
+      "prev_close": 21.41,
+      "return_observed": 0.0042036432
+    },
+    {
+      "symbol": "SIM002",
+      "trade_date": "2024-02-06",
+      "close": 21.44,
+      "prev_close": 21.5,
+      "return_observed": -0.0027906977
+    },
+    {
+      "symbol": "SIM002",
+      "trade_date": "2024-02-07",
+      "close": 21.53,
+      "prev_close": 21.44,
+      "return_observed": 0.0041977612
+    },
+    {
+      "symbol": "SIM002",
+      "trade_date": "2024-02-08",
+      "close": 21.62,
+      "prev_close": 21.53,
+      "return_observed": 0.0041802137
+    },
+    {
+      "symbol": "SIM002",
+      "trade_date": "2024-02-09",
+      "close": 21.71,
+      "prev_close": 21.62,
+      "return_observed": 0.0041628122
+    },
+    {
+      "symbol": "SIM002",
+      "trade_date": "2024-02-12",
+      "close": 21.8,
+      "prev_close": 21.71,
+      "return_observed": 0.004145555
+    },
+    {
+      "symbol": "SIM002",
+      "trade_date": "2024-02-13",
+      "close": 21.74,
+      "prev_close": 21.8,
+      "return_observed": -0.0027522936
+    },
+    {
+      "symbol": "SIM002",
+      "trade_date": "2024-02-14",
+      "close": 21.83,
+      "prev_close": 21.74,
+      "return_observed": 0.0041398344
+    },
+    {
+      "symbol": "SIM002",
+      "trade_date": "2024-02-15",
+      "close": 21.92,
+      "prev_close": 21.83,
+      "return_observed": 0.0041227668
+    },
+    {
+      "symbol": "SIM002",
+      "trade_date": "2024-02-16",
+      "close": 22.01,
+      "prev_close": 21.92,
+      "return_observed": 0.0041058394
+    },
+    {
+      "symbol": "SIM002",
+      "trade_date": "2024-02-19",
+      "close": 22.1,
+      "prev_close": 22.01,
+      "return_observed": 0.0040890504
+    },
+    {
+      "symbol": "SIM002",
+      "trade_date": "2024-02-20",
+      "close": 22.04,
+      "prev_close": 22.1,
+      "return_observed": -0.0027149321
+    },
+    {
+      "symbol": "SIM002",
+      "trade_date": "2024-02-21",
+      "close": 22.13,
+      "prev_close": 22.04,
+      "return_observed": 0.0040834846
+    },
+    {
+      "symbol": "SIM002",
+      "trade_date": "2024-02-22",
+      "close": 22.22,
+      "prev_close": 22.13,
+      "return_observed": 0.0040668775
+    },
+    {
+      "symbol": "SIM002",
+      "trade_date": "2024-02-23",
+      "close": 22.31,
+      "prev_close": 22.22,
+      "return_observed": 0.004050405
+    },
+    {
+      "symbol": "SIM002",
+      "trade_date": "2024-02-26",
+      "close": 22.4,
+      "prev_close": 22.31,
+      "return_observed": 0.0040340654
+    }
+  ],
+  "latest": [
+    {
+      "symbol": "SIM001",
+      "trade_date": "2024-02-26",
+      "close": 12.4
+    },
+    {
+      "symbol": "SIM002",
+      "trade_date": "2024-02-26",
+      "close": 22.4
+    }
+  ]
+}

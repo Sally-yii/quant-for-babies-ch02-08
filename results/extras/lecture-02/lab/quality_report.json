@@ -1,0 +1,64 @@
+{
+  "data_kind": "SIMULATION_ONLY_NOT_REAL_A_SHARE_RESULTS",
+  "calendar": "40 pandas business dates; NOT an exchange trading calendar",
+  "raw_rows": 81,
+  "exact_duplicate_rows_removed": 1,
+  "conflicting_duplicate_rows_quarantined": 2,
+  "invalid_rows_quarantined": 5,
+  "clean_rows": 73,
+  "quarantine_rows": 8,
+  "missing_value_policy": "quarantine; never forward-fill prices or label missing bars as suspension",
+  "price_basis": "raw simulation; no corporate action in this fictional dataset",
+  "missing_expected_keys": [
+    {
+      "symbol": "SIM001",
+      "trade_date": "2024-01-11",
+      "status": "unresolved_data_gap"
+    },
+    {
+      "symbol": "SIM001",
+      "trade_date": "2024-01-18",
+      "status": "unresolved_data_gap"
+    },
+    {
+      "symbol": "SIM001",
+      "trade_date": "2024-01-19",
+      "status": "unresolved_data_gap"
+    },
+    {
+      "symbol": "SIM001",
+      "trade_date": "2024-01-22",
+      "status": "unresolved_data_gap"
+    },
+    {
+      "symbol": "SIM002",
+      "trade_date": "2024-01-16",
+      "status": "simulated_suspension"
+    },
+    {
+      "symbol": "SIM002",
+      "trade_date": "2024-01-23",
+      "status": "unresolved_data_gap"
+    },
+    {
+      "symbol": "SIM002",
+      "trade_date": "2024-01-24",
+      "status": "unresolved_data_gap"
+    }
+  ],
+  "sqlite_version": "3.45.3",
+  "pandas_version": "2.2.3",
+  "pandas_sql_return_match": true,
+  "checks": {
+    "unique_symbol_date": true,
+    "no_missing_required_fields": true,
+    "sorted_by_symbol_date": true,
+    "per_stock_first_return_is_missing": true,
+    "row_accounting": true,
+    "pandas_sql_keys_nulls_values_match": true,
+    "ma5_warmup_boundary": true,
+    "ma20_warmup_boundary": true,
+    "momentum20_warmup_boundary": true,
+    "future_perturbation_preserves_past_features": true
+  }
+}

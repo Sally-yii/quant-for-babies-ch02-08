@@ -1,0 +1,16 @@
+[
+  {
+    "provider": "yfinance",
+    "success": false,
+    "exit_code": 1,
+    "output": "RESULT_ROWS 0\n",
+    "error": "1 Failed download:\n['AAPL']: YFRateLimitError('Too Many Requests. Rate limited. Try after a while.')"
+  },
+  {
+    "provider": "akshare",
+    "success": true,
+    "exit_code": 0,
+    "output": "RESULT_ROWS 10070\n",
+    "error": ""
+  }
+]

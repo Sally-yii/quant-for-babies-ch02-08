@@ -1,0 +1,55 @@
+{
+  "data_kind": "SIMULATION_ONLY_NOT_REAL_A_SHARE_RESULTS",
+  "calendar": "80 pandas business dates; NOT an exchange trading calendar",
+  "n_symbols": 8,
+  "input_rows": 639,
+  "grid_rows": 640,
+  "missing_grid_rows_added": 1,
+  "missing_prices": 3,
+  "unknown_turnover_rows": 2,
+  "snapshot_date": "2024-04-22",
+  "snapshot_common_n": 8,
+  "common_sample_policy": "all three factors finite, in predeclared universe, same trade_date",
+  "mad_k": 3.0,
+  "mad_scaled_by_1_4826": false,
+  "mad_zero_policy": "keep raw and flag",
+  "min_n": 5,
+  "volatility_ddof": 1,
+  "zscore_ddof": 0,
+  "volatility_annualized": false,
+  "directions": {
+    "mom20": 1,
+    "vol20": -1,
+    "turn20": -1
+  },
+  "direction_note": "teaching hypotheses, never fitted to future returns",
+  "pandas_version": "2.2.3",
+  "checks": {
+    "manual_momentum_10_percent": true,
+    "sample_std_ddof1": true,
+    "turnover_mean_and_warmup": true,
+    "stock_boundaries": true,
+    "calendar_gap_propagation": true,
+    "raw_mad_manual_example": true,
+    "mad_zero_keeps_values": true,
+    "zero_std_is_missing": true,
+    "min_n_is_enforced": true,
+    "zscore_mean0_std1": true,
+    "fixed_directions": true,
+    "negative_volatility_or_turnover_excluded": true,
+    "future_perturbation_preserves_past": true,
+    "unique_complete_calendar_grid": true,
+    "no_backfill_or_zero_fill": true,
+    "snapshot_has_eight_common_stocks": true
+  },
+  "factor_nonmissing_rows": {
+    "mom20": 427,
+    "vol20": 427,
+    "turn20": 448
+  },
+  "preprocessing_counts": {
+    "ok": 180,
+    "insufficient_n": 60
+  },
+  "input_sha256": "e9f79110d3ad473eaac2fed48797ef4bf25e6c1fa1785dce6791c8a1c0cb83bd"
+}

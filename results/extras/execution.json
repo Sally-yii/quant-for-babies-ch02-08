@@ -1,0 +1,270 @@
+{
+  "lecture01": {
+    "notebook": "notebooks/extra01.formulas.ipynb",
+    "executed_cells": 5,
+    "errors": []
+  },
+  "lecture02": {
+    "notebook": "notebooks/extra02.executed.ipynb",
+    "executed_cells": 35,
+    "errors": []
+  },
+  "classroom_blocks": [
+    {
+      "block": 0,
+      "language": "shell",
+      "source_sha256": "84b493323b06807bb6237066c0087eb23c8542a6184b78051bffea334ca79936",
+      "status": "environment commands; Python environment, lab and collector executed separately"
+    },
+    {
+      "block": 1,
+      "language": "shell",
+      "source_sha256": "ee669b1f0368397baf6d2eb7ff07b35a558678bbcd2563605f211d0e0e539820",
+      "status": "environment commands; Python environment, lab and collector executed separately"
+    },
+    {
+      "block": 2,
+      "language": "python",
+      "source_sha256": "27ffffe75bcced2837e5c707041ef5955b9d30abf2e9e0c935eb11ed1aec5690",
+      "notebook_cell": 3,
+      "status": "executed"
+    },
+    {
+      "block": 3,
+      "language": "shell",
+      "source_sha256": "53b0062d2d4d97757e64ea4e9cd443e04d587609741c18e9897c572e055a7511",
+      "status": "environment commands; Python environment, lab and collector executed separately"
+    },
+    {
+      "block": 4,
+      "language": "python",
+      "source_sha256": "776e12370d73983e815f7c415cd3c88a70ef281d8a6e45ebb5ed18d313f11f0e",
+      "notebook_cell": 6,
+      "status": "executed"
+    },
+    {
+      "block": 5,
+      "language": "python",
+      "source_sha256": "1ec8f8c487b989d161a61e7330c148c31f72192f5f9c5b1804be51df7f7babef",
+      "notebook_cell": 10,
+      "status": "executed"
+    },
+    {
+      "block": 6,
+      "language": "python",
+      "source_sha256": "98c931db0932cf2ba9ce527d12e816f47a3ceca4834be9e1517fcd00f28f0896",
+      "notebook_cell": 13,
+      "status": "executed"
+    },
+    {
+      "block": 7,
+      "language": "python",
+      "source_sha256": "593907c8b16ba6a8e85bb756bf16b8e7c1725bb0438f7bb33e58a4e66d5146cd",
+      "notebook_cell": 16,
+      "status": "executed"
+    },
+    {
+      "block": 8,
+      "language": "python",
+      "source_sha256": "610960d784ee0ea78ae90515bb221068c044c61c02be8186ac3f0b8c3c329c59",
+      "notebook_cell": 19,
+      "status": "executed"
+    },
+    {
+      "block": 9,
+      "language": "python",
+      "source_sha256": "f454679aa586fe1d04e25ada516e1ad50b3f5d95c08f8ed4b7859f1fa523adbf",
+      "notebook_cell": 23,
+      "status": "executed"
+    },
+    {
+      "block": 10,
+      "language": "python",
+      "source_sha256": "6804b1050745c759431a90d0175c091fc1452ebde38b7fe04b029345a48efcf8",
+      "notebook_cell": 27,
+      "status": "executed"
+    },
+    {
+      "block": 11,
+      "language": "python",
+      "source_sha256": "885ebddfc4f6164c8f1f611a1e053022b3043ee7122faf4d41f08af94b6207a1",
+      "notebook_cell": 31,
+      "status": "executed"
+    },
+    {
+      "block": 12,
+      "language": "python",
+      "source_sha256": "9608f572fbcaad57ea02550c6ea6f7bb0e88b95a876462a07fd19dc0ed78cb59",
+      "notebook_cell": 34,
+      "status": "executed"
+    },
+    {
+      "block": 13,
+      "language": "sql",
+      "source_sha256": "61855e5a88a6645e02d6e5a74b71fad38cda074e80e927427a9d02ad9f30f201",
+      "notebook_cell": 38,
+      "status": "executed"
+    },
+    {
+      "block": 14,
+      "language": "sql",
+      "source_sha256": "041bd2be6a498566a9f448250e6e6740fccc263eade9a56173265f6f4eb968a5",
+      "notebook_cell": 40,
+      "status": "executed"
+    },
+    {
+      "block": 15,
+      "language": "python",
+      "source_sha256": "7b827aee60b159e5c12cfc4058753e66bb9617f8324a6edd96c7551ab5ef3c90",
+      "notebook_cell": 42,
+      "status": "executed"
+    },
+    {
+      "block": 16,
+      "language": "sql",
+      "source_sha256": "24c587bec5b360a1ac691d4114b75563aa8c62f92037469fc1ad0e4b8e351d90",
+      "notebook_cell": 45,
+      "status": "executed"
+    },
+    {
+      "block": 17,
+      "language": "sql",
+      "source_sha256": "1d9299ee33f407d86b5c5c6d2e09174a3cf2f62e0e0f0b12348539c8b20255c4",
+      "notebook_cell": 47,
+      "status": "executed"
+    },
+    {
+      "block": 18,
+      "language": "sql",
+      "source_sha256": "c9167d770991e14b6ceeef3ef6e0df4de87207ddafa644823e22547f45957a72",
+      "notebook_cell": 49,
+      "status": "executed"
+    },
+    {
+      "block": 19,
+      "language": "sql",
+      "source_sha256": "3d88adcfc4646ed9c066377068e9577e8377691803eb7bbad20c6e1b3500a7e6",
+      "notebook_cell": 52,
+      "status": "executed"
+    },
+    {
+      "block": 20,
+      "language": "sql",
+      "source_sha256": "7f9ed526a2ccbebb2bdcc2f9ef31e7a93c0c0988e8169bc341c671e8efeb9a95",
+      "notebook_cell": 54,
+      "status": "executed"
+    },
+    {
+      "block": 21,
+      "language": "shell",
+      "source_sha256": "9db22b6a3ffaae46a64cebff76b417c1671fcd2ea25322553472a9424ff8f91b",
+      "status": "environment commands; Python environment, lab and collector executed separately"
+    },
+    {
+      "block": 22,
+      "language": "python",
+      "source_sha256": "e9a20bf84afe64849feea33e3a2d47d551e983b133dfe4a15a4959afc1763984",
+      "notebook_cell": 56,
+      "status": "executed"
+    },
+    {
+      "block": 23,
+      "language": "sql",
+      "source_sha256": "798b217eb26a8020ea5520facae2f1de46e72e2d8e5161e4bdbdd1027d0317cd",
+      "notebook_cell": 59,
+      "status": "executed"
+    }
+  ],
+  "market_data_mode": "Collector ran native AkShare successfully; classroom block 4 replays that immutable real snapshot after endpoint rate limiting.",
+  "market_snapshot": {
+    "source": "AkShare / Eastmoney stock_zh_a_hist",
+    "symbol": "601318",
+    "start": "20250620",
+    "end": "20250704",
+    "period": "daily",
+    "volume_unit": "lot (手)",
+    "amount_unit": "CNY",
+    "fetched_at_utc": "2026-11-12T13:49:00.267274+00:00",
+    "python": "3.13.5",
+    "akshare": "1.20.35",
+    "pandas": "2.2.3",
+    "files": {
+      "601318_raw.csv": {
+        "adjust": "",
+        "rows": 11,
+        "sha256": "15b773641f5de00aaf5c8d55082dec59a5817db8c8d66d4d6903a8f3741b2c5c"
+      },
+      "601318_hfq.csv": {
+        "adjust": "hfq",
+        "rows": 11,
+        "sha256": "2f628c174a5889d28ceef4e013ba037aae37d11980832aed4524d143b2f8b8ce"
+      }
+    }
+  },
+  "python_blocks": 12,
+  "sql_blocks": 8,
+  "lab_report": {
+    "data_kind": "SIMULATION_ONLY_NOT_REAL_A_SHARE_RESULTS",
+    "calendar": "40 pandas business dates; NOT an exchange trading calendar",
+    "raw_rows": 81,
+    "exact_duplicate_rows_removed": 1,
+    "conflicting_duplicate_rows_quarantined": 2,
+    "invalid_rows_quarantined": 5,
+    "clean_rows": 73,
+    "quarantine_rows": 8,
+    "missing_value_policy": "quarantine; never forward-fill prices or label missing bars as suspension",
+    "price_basis": "raw simulation; no corporate action in this fictional dataset",
+    "missing_expected_keys": [
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-11",
+        "status": "unresolved_data_gap"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-18",
+        "status": "unresolved_data_gap"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-19",
+        "status": "unresolved_data_gap"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-22",
+        "status": "unresolved_data_gap"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-01-16",
+        "status": "simulated_suspension"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-01-23",
+        "status": "unresolved_data_gap"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-01-24",
+        "status": "unresolved_data_gap"
+      }
+    ],
+    "sqlite_version": "3.45.3",
+    "pandas_version": "2.2.3",
+    "pandas_sql_return_match": true,
+    "checks": {
+      "unique_symbol_date": true,
+      "no_missing_required_fields": true,
+      "sorted_by_symbol_date": true,
+      "per_stock_first_return_is_missing": true,
+      "row_accounting": true,
+      "pandas_sql_keys_nulls_values_match": true,
+      "ma5_warmup_boundary": true,
+      "ma20_warmup_boundary": true,
+      "momentum20_warmup_boundary": true,
+      "future_perturbation_preserves_past_features": true
+    }
+  }
+}

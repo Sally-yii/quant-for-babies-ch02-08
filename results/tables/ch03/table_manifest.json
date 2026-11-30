@@ -1,0 +1,142 @@
+[
+  {
+    "cell": 7,
+    "variable": "demo",
+    "path": "results/tables/ch03/cell007_demo.csv",
+    "shape": [
+      180,
+      2
+    ],
+    "sha256": "680d9ec04aa38069313df9b70161acb68cabb28016a483c3b137ff242ab610b0"
+  },
+  {
+    "cell": 9,
+    "variable": "raw",
+    "path": "results/tables/ch03/cell009_raw.csv",
+    "shape": [
+      500,
+      5
+    ],
+    "sha256": "5f373badcd1650bb0d75808e29826261521a2205d247cb0a72698729d60a2da6"
+  },
+  {
+    "cell": 9,
+    "variable": "df",
+    "path": "results/tables/ch03/cell009_df.csv",
+    "shape": [
+      500,
+      3
+    ],
+    "sha256": "7652f21ef2fe38eeb243626e59a99c4bae4e53fd016e98ee2a46ad098e95d250"
+  },
+  {
+    "cell": 11,
+    "variable": "raw",
+    "path": "results/tables/ch03/cell011_raw.csv",
+    "shape": [
+      527,
+      6
+    ],
+    "sha256": "d98e7499861b832f4018e5c401f20384c470b44d3a68cec479cc8628f848b1e5"
+  },
+  {
+    "cell": 11,
+    "variable": "df",
+    "path": "results/tables/ch03/cell011_df.csv",
+    "shape": [
+      500,
+      3
+    ],
+    "sha256": "03b5c365d3a6a73f26171919a8a21f12b81f0042a434ec91a871e1363d3d538e"
+  },
+  {
+    "cell": 14,
+    "variable": "df",
+    "path": "results/tables/ch03/cell014_df.csv",
+    "shape": [
+      500,
+      5
+    ],
+    "sha256": "8160ea5ac1aac763480db04ae654d54570e9b68afb88b7c7606b56aa777a4eb3"
+  },
+  {
+    "cell": 14,
+    "variable": "golden",
+    "path": "results/tables/ch03/cell014_golden.csv",
+    "shape": [
+      15,
+      5
+    ],
+    "sha256": "55351645777a388ea601007b5255c9bb46a566d2419c14303084de252550c4fa"
+  },
+  {
+    "cell": 14,
+    "variable": "death",
+    "path": "results/tables/ch03/cell014_death.csv",
+    "shape": [
+      15,
+      5
+    ],
+    "sha256": "e029f0e2972cbc301553d523da5f2b513ec551853570ee4f2f7ef735debf2329"
+  },
+  {
+    "cell": 17,
+    "variable": "df",
+    "path": "results/tables/ch03/cell017_df.csv",
+    "shape": [
+      500,
+      7
+    ],
+    "sha256": "2c26ab04f01665926dc544343d7bb5f7e89c11c23d2b8a48425784ad4aa9d7cb"
+  },
+  {
+    "cell": 20,
+    "variable": "buys",
+    "path": "results/tables/ch03/cell020_buys.csv",
+    "shape": [
+      15,
+      7
+    ],
+    "sha256": "e36e3e93fdbcc3d10e5422be1ee2ef29a112846c64ab582c18441dd4ed879386"
+  },
+  {
+    "cell": 20,
+    "variable": "sells",
+    "path": "results/tables/ch03/cell020_sells.csv",
+    "shape": [
+      15,
+      7
+    ],
+    "sha256": "7a1577045e1be62026d65b8c79b448839be50b3f292ad36e04ec008c4cb03c41"
+  },
+  {
+    "cell": 21,
+    "variable": "recent",
+    "path": "results/tables/ch03/cell021_recent.csv",
+    "shape": [
+      108,
+      7
+    ],
+    "sha256": "11140ed1a860948c60c1aec06af831448cf7da5720845267dc738b3c2a1b9a96"
+  },
+  {
+    "cell": 21,
+    "variable": "buys_r",
+    "path": "results/tables/ch03/cell021_buys_r.csv",
+    "shape": [
+      3,
+      7
+    ],
+    "sha256": "41cb56aa72236183cf84528ec89079ef8fb9826eb4409888baea9dfb834922c8"
+  },
+  {
+    "cell": 21,
+    "variable": "sells_r",
+    "path": "results/tables/ch03/cell021_sells_r.csv",
+    "shape": [
+      2,
+      7
+    ],
+    "sha256": "5dc162e6f995931162996b8e73161a1bd44184bd27a4c5f41deec0ec903910be"
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "symbol": "AAPL",
+    "source": "Eastmoney qfq snapshot",
+    "rows": 1281,
+    "start": "2021-10-01",
+    "end": "2026-11-06"
+  },
+  {
+    "symbol": "MSFT",
+    "source": "Eastmoney qfq snapshot",
+    "rows": 1281,
+    "start": "2021-10-01",
+    "end": "2026-11-06"
+  },
+  {
+    "symbol": "JPM",
+    "source": "Eastmoney qfq snapshot",
+    "rows": 1281,
+    "start": "2021-10-01",
+    "end": "2026-11-06"
+  },
+  {
+    "symbol": "XLE",
+    "source": "Eastmoney qfq snapshot",
+    "rows": 1281,
+    "start": "2021-10-01",
+    "end": "2026-11-06"
+  },
+  {
+    "symbol": "SPY",
+    "source": "Eastmoney qfq snapshot",
+    "rows": 1281,
+    "start": "2021-10-01",
+    "end": "2026-11-06"
+  }
+]

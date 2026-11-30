@@ -1,0 +1,4 @@
+split,start_index,stop_index_exclusive,lecture04_formal_usable_xy_pairs,interpretation
+development,0,40,0,Same 80-date data insufficient for formal three-stage factor evaluation; no OOS claim
+validation,40,60,0,Same 80-date data insufficient for formal three-stage factor evaluation; no OOS claim
+test,60,80,0,Same 80-date data insufficient for formal three-stage factor evaluation; no OOS claim

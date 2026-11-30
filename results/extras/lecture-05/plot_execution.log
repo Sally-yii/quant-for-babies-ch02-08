@@ -1,0 +1,15 @@
+{
+  "data_kind": "SIMULATION_ONLY_NOT_REAL_A_SHARE_RESULTS",
+  "files": [
+    "score_ranking.png",
+    "score_ranking.svg",
+    "portfolio_weights.png",
+    "portfolio_weights.svg",
+    "nav_comparison.png",
+    "nav_comparison.svg",
+    "drawdown.png",
+    "drawdown.svg",
+    "cost_sensitivity.png",
+    "cost_sensitivity.svg"
+  ]
+}

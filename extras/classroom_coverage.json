@@ -1,0 +1,27 @@
+[
+  {
+    "lecture": 1,
+    "python_classroom_blocks": 0,
+    "sql_classroom_blocks": 0
+  },
+  {
+    "lecture": 2,
+    "python_classroom_blocks": 12,
+    "sql_classroom_blocks": 8
+  },
+  {
+    "lecture": 3,
+    "python_classroom_blocks": 15,
+    "sql_classroom_blocks": 0
+  },
+  {
+    "lecture": 4,
+    "python_classroom_blocks": 13,
+    "sql_classroom_blocks": 0
+  },
+  {
+    "lecture": 5,
+    "python_classroom_blocks": 10,
+    "sql_classroom_blocks": 0
+  }
+]

@@ -1,0 +1,5 @@
+signal_date,execution_date,signal_kind,status
+2024-01-31,2024-02-01,completed_grid_month,scheduled_next_open
+2024-02-29,2024-03-01,completed_grid_month,scheduled_next_open
+2024-03-29,2024-04-01,completed_grid_month,scheduled_next_open
+2024-04-22,,terminal_partial_month_audit,terminal_no_next_open

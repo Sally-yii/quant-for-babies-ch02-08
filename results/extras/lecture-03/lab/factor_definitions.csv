@@ -1,0 +1,4 @@
+factor,formula,unit,history,statistic_ddof,annualized,direction,available_at,meaning
+mom20,P[t]/P[t-20]-1,decimal return,21 consecutive valid prices,not applicable,False,1,after t close,20-period price momentum
+vol20,sample_std(r[t-19:t]),decimal return,20 consecutive valid one-period returns (21 prices),1,False,-1,after t close,historical daily return dispersion
+turn20,mean(turnover[t-19:t]),decimal ratio,20 consecutive valid turnover values,not applicable,False,-1,after t close,average trading activity; denominator must be defined

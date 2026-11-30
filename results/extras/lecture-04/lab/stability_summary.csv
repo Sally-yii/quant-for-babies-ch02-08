@@ -1,0 +1,3 @@
+factor,n_periods,mean_ic,sample_sd_ic,icir,positive_ic_fraction,status,annualized,independence_assumed
+A,5,0.039999999999999994,0.1,0.3999999999999999,0.8,ok,False,False
+B,5,0.04,0.04,1.0,0.8,ok,False,False

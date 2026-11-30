@@ -1,0 +1,113 @@
+{
+  "layout": "Markdown explanation → original code → saved output",
+  "unique_main_formula_explanations": 46,
+  "notebooks": [
+    {
+      "notebook": "ch02.snapshot.ipynb",
+      "markdown_note_cells": 5,
+      "code_outputs_unchanged": true,
+      "executable_statements_unchanged": true,
+      "saved_output_sha256": "a79d5deafc0e6ffdff5337ae7e0b8e948322bc76f3820e879cdb7ee1ecbe46cf"
+    },
+    {
+      "notebook": "ch03.snapshot.ipynb",
+      "markdown_note_cells": 6,
+      "code_outputs_unchanged": true,
+      "executable_statements_unchanged": true,
+      "saved_output_sha256": "e8a40863d1158ef59710845f5e22e43a53eb59e91d653e23c66bdfb813220c4c"
+    },
+    {
+      "notebook": "ch04.snapshot.ipynb",
+      "markdown_note_cells": 4,
+      "code_outputs_unchanged": true,
+      "executable_statements_unchanged": true,
+      "saved_output_sha256": "7479884f43f5c31313ded301ce1032afe69e89bab225b7ce822c885fb538ee78"
+    },
+    {
+      "notebook": "ch05.snapshot.ipynb",
+      "markdown_note_cells": 5,
+      "code_outputs_unchanged": true,
+      "executable_statements_unchanged": true,
+      "saved_output_sha256": "1e2644116c63d95341ada832bf46f8ded64f5345408d7ed1a7eba43862dc6296"
+    },
+    {
+      "notebook": "ch06.native.ipynb",
+      "markdown_note_cells": 2,
+      "code_outputs_unchanged": true,
+      "executable_statements_unchanged": true,
+      "saved_output_sha256": "4f43024fec896ee653746951d8d8231930a4bbf5a5776f3102feb6c72513a9f4"
+    },
+    {
+      "notebook": "ch06.snapshot.ipynb",
+      "markdown_note_cells": 2,
+      "code_outputs_unchanged": true,
+      "executable_statements_unchanged": true,
+      "saved_output_sha256": "51cda5c8d8cdc1392e5feff82effc1c085f37d6c8bef7fb7d5ab8b373f3bab29"
+    },
+    {
+      "notebook": "ch07.native.ipynb",
+      "markdown_note_cells": 2,
+      "code_outputs_unchanged": true,
+      "executable_statements_unchanged": true,
+      "saved_output_sha256": "f3f48807350df2a213898a605f4781ea1204255527730b4f91fa7ddd458e4a4b"
+    },
+    {
+      "notebook": "ch07.snapshot.ipynb",
+      "markdown_note_cells": 2,
+      "code_outputs_unchanged": true,
+      "executable_statements_unchanged": true,
+      "saved_output_sha256": "b105e3acd1bbee29d90f793c691acfebb44fefb38229c957ea038b90a8bab4d4"
+    },
+    {
+      "notebook": "ch08.native.ipynb",
+      "markdown_note_cells": 3,
+      "code_outputs_unchanged": true,
+      "executable_statements_unchanged": true,
+      "saved_output_sha256": "52151c3c1f7e5585426525446d8966c2f596c890b960c5fe804ccc4dbc9c8e53"
+    },
+    {
+      "notebook": "ch08.snapshot.ipynb",
+      "markdown_note_cells": 3,
+      "code_outputs_unchanged": true,
+      "executable_statements_unchanged": true,
+      "saved_output_sha256": "8797ad3b2344e58c5862ef6264441e461769637a6ec4d62419c26f0e184fae80"
+    },
+    {
+      "notebook": "extra01.formulas.ipynb",
+      "markdown_note_cells": 5,
+      "code_outputs_unchanged": true,
+      "executable_statements_unchanged": true,
+      "saved_output_sha256": "a9e31158d54fc54cf61951b27440856dfb892e64025009124bea1b8cb58d40df"
+    },
+    {
+      "notebook": "extra02.executed.ipynb",
+      "markdown_note_cells": 5,
+      "code_outputs_unchanged": true,
+      "executable_statements_unchanged": true,
+      "saved_output_sha256": "39631a86745a25ce4076268ed38d8b943b4fa3fb78be0c48d3dc5d79b5a920d6"
+    },
+    {
+      "notebook": "extra03.executed.ipynb",
+      "markdown_note_cells": 1,
+      "code_outputs_unchanged": true,
+      "executable_statements_unchanged": true,
+      "saved_output_sha256": "fff6aa35bbb165e8b6631523f50b2d374949e6c866b37ee470ae76ca15a69d9f"
+    },
+    {
+      "notebook": "extra04.executed.ipynb",
+      "markdown_note_cells": 1,
+      "code_outputs_unchanged": true,
+      "executable_statements_unchanged": true,
+      "saved_output_sha256": "422d25f8f1c1e8cef00afd7bf63fc1660c8df2af34a608f6cb213fecd0f5b45d"
+    },
+    {
+      "notebook": "extra05.executed.ipynb",
+      "markdown_note_cells": 1,
+      "code_outputs_unchanged": true,
+      "executable_statements_unchanged": true,
+      "saved_output_sha256": "14a080d98b0e544423e1c21ca2b005092d1cdb10dd34827e1a966116a04d3128"
+    }
+  ],
+  "all_outputs_unchanged": true,
+  "all_executable_statements_unchanged": true
+}

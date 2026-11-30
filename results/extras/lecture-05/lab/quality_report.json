@@ -1,0 +1,116 @@
+{
+  "data_kind": "SIMULATION_ONLY_NOT_REAL_A_SHARE_RESULTS",
+  "factor_source_sha256": "307bfd9cd9c194ba9c8faa9197a791cfb1c0550c40916f88a5c5dbb6ba4f90b1",
+  "raw_generator_csv_sha256": "e9f79110d3ad473eaac2fed48797ef4bf25e6c1fa1785dce6791c8a1c0cb83bd",
+  "input_rows": 639,
+  "grid_rows": 640,
+  "directions": {
+    "mom20": 1,
+    "vol20": -1,
+    "turn20": -1
+  },
+  "factor_source": "unchanged lecture 03 module",
+  "calendar_dates": 80,
+  "symbols": 8,
+  "executable_signals": 3,
+  "terminal_snapshot_is_partial_month": true,
+  "multi_base_order_status_counts": {
+    "filled": 7,
+    "synthetic_open_auction_halt": 1,
+    "synthetic_buy_blocked": 1,
+    "synthetic_sell_blocked": 1,
+    "partial_cash_limit": 1,
+    "cash_below_one_lot": 1
+  },
+  "multi_base_metrics": {
+    "strategy": "multi",
+    "scenario": "base",
+    "n_periods": 80,
+    "total_return": 0.1158095571676121,
+    "annualized_return": 0.4122407612673369,
+    "annualized_vol": 0.047997200189211775,
+    "sharpe": 7.220201126962487,
+    "max_drawdown": -0.023709049198104792,
+    "annualization_days": 252,
+    "daily_risk_free": 0.0,
+    "sample_sd_ddof": 1,
+    "metric_note": "80 simulated periods including cash warmup; short sample, not an OOS claim",
+    "total_commission": 731.3115608440212,
+    "total_sell_tax": 360.82569931029263,
+    "total_slippage_cost": 1218.604305456297,
+    "total_trade_cost": 2310.741565610611,
+    "total_gross_turnover": 2.3035663952610648,
+    "filled_trades": 8
+  },
+  "config": {
+    "initial_cash": 1000000.0,
+    "lot_size": 100,
+    "top_n": 3,
+    "factor_directions": {
+      "mom20": 1,
+      "vol20": -1,
+      "turn20": -1
+    },
+    "factor_weights": {
+      "mom20": 0.3333333333333333,
+      "vol20": 0.3333333333333333,
+      "turn20": 0.3333333333333333
+    },
+    "costs": {
+      "zero": {
+        "commission": 0.0,
+        "sell_tax": 0.0,
+        "slippage": 0.0
+      },
+      "base": {
+        "commission": 0.0003,
+        "sell_tax": 0.0005,
+        "slippage": 0.0005
+      },
+      "high": {
+        "commission": 0.0006,
+        "sell_tax": 0.001,
+        "slippage": 0.001
+      }
+    },
+    "cost_note": "Fictional decimal rates; not current or historical A-share fees; no minimum commission",
+    "execution": "signal after close, next grid opening; sell old shares before cash-limited buys; unfilled expire",
+    "opening_quote": "previous close_raw*(1+0.001*sin(0.37*date_index+stock_index)); never current/future close",
+    "valuation": "observed raw close; last observed close only for flagged valuation on missing-close dates",
+    "turnover": "sum(abs(filled_quantity)*opening_mid_quote)/pretrade_open_equity, gross L1; no division by two",
+    "cash_rate": 0.0,
+    "daily_risk_free": 0.0,
+    "annualization_days": 252
+  },
+  "checks": {
+    "unchanged_complete_factor_grid_and_missing_prices": true,
+    "raw_equals_adjusted_only_in_no_corporate_action_simulation": true,
+    "three_monthly_executions_terminal_snapshot_not_executed": true,
+    "cash_never_negative": true,
+    "integer_lots_and_long_only": true,
+    "signals_execute_at_next_open_only": true,
+    "cash_warmup_not_backdated": true,
+    "daily_nav_cash_shares_reconcile": true,
+    "nav_cumprod_matches_ledger": true,
+    "opening_equity_loses_costs_exactly_once": true,
+    "gross_turnover_matches_filled_mid_notional": true,
+    "drawdown_includes_initial_one": true,
+    "no_sale_of_same_day_new_purchases": true,
+    "actual_orders_exercise_auction_buy_and_sell_blocks": true,
+    "missing_close_valuation_flagged_without_factor_fill": true,
+    "zero_cost_is_full_separate_ledger_rerun": true,
+    "constant_returns_and_initial_loss_metric_edges": true,
+    "independent_two_stock_cost_example": true,
+    "future_changes_do_not_rewrite_past_factors_or_current_open": true,
+    "future_changes_preserve_past_targets_and_ledger": true,
+    "fixed_split_matured_xy_counts_remain_zero": true,
+    "common_signal_candidates_and_same_execution_rules": true
+  },
+  "pandas_version": "2.2.3",
+  "limitations": [
+    "Small synthetic data and three executions; no real or OOS validity claim",
+    "No order book, intraday paths, real limit queues, delisting, dividends or corporate actions",
+    "Deterministic buy priority, no minimum commission, expired unfilled orders, flagged stale valuation",
+    "Top3 and 100-share lots are teaching conventions; benchmark is simulated equalweight portfolio"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "chapter": 4,
+  "mode": "snapshot",
+  "notebook": "notebooks/ch04.snapshot.ipynb",
+  "original_cells": 8,
+  "executed_cells": 8,
+  "errors": [],
+  "mapping": [
+    {
+      "original_index": 3,
+      "executed_index": 3,
+      "source_sha256": "91f304c9b7111f9b2ac4ce388846df0123c0c8b7bc55ca5740cd05a14695edec",
+      "markdown_notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original_index": 6,
+      "executed_index": 7,
+      "source_sha256": "47e73465f8af7a39eddf2b33ac31740e3ae62fd004aa860dd0a2c31f88a915c6",
+      "markdown_notes_sha256": "866136ca551c981c13fd0018990d518f1f71fde35db58acfd205e1cb5b3eaac4"
+    },
+    {
+      "original_index": 7,
+      "executed_index": 10,
+      "source_sha256": "23dd3991cb703ad18578bfafb6d4fd776727868a40cdb58a05569ed62219cee1",
+      "markdown_notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original_index": 9,
+      "executed_index": 14,
+      "source_sha256": "276e273b33855f080db49ffdd806e77ad99ef3364ca2d616de3d93b3e1821f80",
+      "markdown_notes_sha256": "23f7e1102e67244ef40dbf6abc216cd515a5c4ec8d966bf082050b0c04187ec0"
+    },
+    {
+      "original_index": 11,
+      "executed_index": 17,
+      "source_sha256": "9929950922970482226d2c66df300b77317f955423195c33eedbfb040af8d415",
+      "markdown_notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original_index": 12,
+      "executed_index": 20,
+      "source_sha256": "b37f2b3eb7dc042f9366119f59d4f77834c1839d7c41186843ddff5b0c6d0eaf",
+      "markdown_notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original_index": 14,
+      "executed_index": 24,
+      "source_sha256": "fa6b675ae70c5d43e6b8bde77b916ecd1017c471306abb681e6acd293d6242e7",
+      "markdown_notes_sha256": "6a51a2fb12e5a3d345f2e49351b4f84f254b72c4d5b08fa12f65bab4746c74b8"
+    },
+    {
+      "original_index": 16,
+      "executed_index": 28,
+      "source_sha256": "595b69c050073b45782d8602822e509f8dc32184c8696dfc009abcaf1ea5dcd3",
+      "markdown_notes_sha256": "70189006a6e1acb5cd00d3c9aab5ec0d13abf729ffe3833c62a716a515b992ad"
+    }
+  ]
+}

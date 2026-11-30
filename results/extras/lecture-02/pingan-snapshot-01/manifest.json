@@ -1,0 +1,25 @@
+{
+  "source": "AkShare / Eastmoney stock_zh_a_hist",
+  "symbol": "601318",
+  "start": "20250620",
+  "end": "20250704",
+  "period": "daily",
+  "volume_unit": "lot (手)",
+  "amount_unit": "CNY",
+  "fetched_at_utc": "2026-11-12T13:49:00.267274+00:00",
+  "python": "3.13.5",
+  "akshare": "1.20.35",
+  "pandas": "2.2.3",
+  "files": {
+    "601318_raw.csv": {
+      "adjust": "",
+      "rows": 11,
+      "sha256": "15b773641f5de00aaf5c8d55082dec59a5817db8c8d66d4d6903a8f3741b2c5c"
+    },
+    "601318_hfq.csv": {
+      "adjust": "hfq",
+      "rows": 11,
+      "sha256": "2f628c174a5889d28ceef4e013ba037aae37d11980832aed4524d143b2f8b8ce"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "symbol": "AAPL",
+    "source": "Eastmoney qfq snapshot",
+    "rows": 250,
+    "start": "2025-11-10",
+    "end": "2026-11-06"
+  },
+  {
+    "symbol": "AAPL",
+    "source": "Eastmoney qfq snapshot",
+    "rows": 250,
+    "start": "2025-11-10",
+    "end": "2026-11-06"
+  },
+  {
+    "symbol": "TSLA",
+    "source": "Eastmoney qfq snapshot",
+    "rows": 250,
+    "start": "2025-11-10",
+    "end": "2026-11-06"
+  },
+  {
+    "symbol": "NVDA",
+    "source": "Eastmoney qfq snapshot",
+    "rows": 250,
+    "start": "2025-11-10",
+    "end": "2026-11-06"
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "data_kind": "SIMULATION_ONLY_NOT_REAL_A_SHARE_RESULTS",
+  "input_rows": 639,
+  "grid_rows": 640,
+  "snapshot_date": "2024-04-22",
+  "snapshot_common_n": 8,
+  "checks": {
+    "manual_momentum_10_percent": true,
+    "sample_std_ddof1": true,
+    "turnover_mean_and_warmup": true,
+    "stock_boundaries": true,
+    "calendar_gap_propagation": true,
+    "raw_mad_manual_example": true,
+    "mad_zero_keeps_values": true,
+    "zero_std_is_missing": true,
+    "min_n_is_enforced": true,
+    "zscore_mean0_std1": true,
+    "fixed_directions": true,
+    "negative_volatility_or_turnover_excluded": true,
+    "future_perturbation_preserves_past": true,
+    "unique_complete_calendar_grid": true,
+    "no_backfill_or_zero_fill": true,
+    "snapshot_has_eight_common_stocks": true
+  },
+  "output": "C:\\Users\\Lenovo\\Documents\\Codex\\2026-11-06\\github-thresholdnnis-quant-for-babies-https\\outputs\\quant-for-babies-ch02-08\\results\\extras\\lecture-03\\lab"
+}
+C:\Users\Lenovo\Documents\Codex\2026-11-06\github-thresholdnnis-quant-for-babies-https\outputs\quant-for-babies-ch02-08\extras\lecture-03\factor_lab.py:120: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  result["in_universe"] = result["in_universe"].fillna(True).astype(bool)
+C:\Users\Lenovo\Documents\Codex\2026-11-06\github-thresholdnnis-quant-for-babies-https\outputs\quant-for-babies-ch02-08\extras\lecture-03\factor_lab.py:120: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  result["in_universe"] = result["in_universe"].fillna(True).astype(bool)
+C:\Users\Lenovo\Documents\Codex\2026-11-06\github-thresholdnnis-quant-for-babies-https\outputs\quant-for-babies-ch02-08\extras\lecture-03\factor_lab.py:120: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  result["in_universe"] = result["in_universe"].fillna(True).astype(bool)

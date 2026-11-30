@@ -1,0 +1,17 @@
+{
+  "data_kind": "SIMULATION_ONLY_NOT_REAL_A_SHARE_RESULTS",
+  "snapshot_date": "2024-03-25",
+  "snapshot_n": 7,
+  "files": [
+    "factor_return_scatter.png",
+    "factor_return_scatter.svg",
+    "rank_ic_series.png",
+    "rank_ic_series.svg",
+    "quintile_forward_returns.png",
+    "quintile_forward_returns.svg",
+    "factor_correlations.png",
+    "factor_correlations.svg",
+    "ic_stability.png",
+    "ic_stability.svg"
+  ]
+}

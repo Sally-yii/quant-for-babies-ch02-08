@@ -1,0 +1,89 @@
+[
+  {
+    "cell": 5,
+    "variable": "prices",
+    "path": "results/tables/ch06_native/cell005_prices.csv",
+    "shape": [
+      774,
+      10
+    ],
+    "sha256": "4854cdb41d1e674e38c94efc42bd50717e7b50f7ac734d45454d9d120e1bb2e6"
+  },
+  {
+    "cell": 5,
+    "variable": "returns",
+    "path": "results/tables/ch06_native/cell005_returns.csv",
+    "shape": [
+      773,
+      10
+    ],
+    "sha256": "fcfac6b5d5c9338d701c0fd770cf7da189e9f882ecb829d6c7ab3662e1e3a52f"
+  },
+  {
+    "cell": 5,
+    "variable": "api_tail",
+    "path": "results/tables/ch06_native/cell005_api_tail.csv",
+    "shape": [
+      1,
+      6
+    ],
+    "sha256": "8120ed3b723acaeca9739ec4d2acca72d2c0f9fe89f303d6e4af1288c110b66c"
+  },
+  {
+    "cell": 5,
+    "variable": "metrics",
+    "path": "results/tables/ch06_native/cell005_metrics.csv",
+    "shape": [
+      10,
+      3
+    ],
+    "sha256": "6b364c16bacccc443d193fef4c958303c1b968c0e5b166fab79b106b4382622c"
+  },
+  {
+    "cell": 5,
+    "variable": "summary",
+    "path": "results/tables/ch06_native/cell005_summary.csv",
+    "shape": [
+      10,
+      3
+    ],
+    "sha256": "64be213abf38a306150f124bc11c4a7bf518f86b4b02705111cfb61e0226a298"
+  },
+  {
+    "cell": 7,
+    "variable": "row",
+    "path": "results/tables/ch06_native/cell007_row.csv",
+    "shape": [
+      3
+    ],
+    "sha256": "0cdb333f3532c7d3cc463e30bddc8f60f0ff5f000def8da61ee82fd988799bca"
+  },
+  {
+    "cell": 9,
+    "variable": "MARKET",
+    "path": "results/tables/ch06_native/cell009_MARKET.csv",
+    "shape": [
+      773
+    ],
+    "sha256": "6fa7b8d73a1a126e4957032bb05334a7f0afc22886b55f364e37dd714bbd0aaa"
+  },
+  {
+    "cell": 9,
+    "variable": "stock",
+    "path": "results/tables/ch06_native/cell009_stock.csv",
+    "shape": [
+      773
+    ],
+    "sha256": "5f24bfc47cb48c1fdfa9a7a5db5111130f64539e4e0fe463a46ad420c2fcde06"
+  },
+  {
+    "cell": 9,
+    "variable": "beta_df",
+    "path": "results/tables/ch06_native/cell009_beta_df.csv",
+    "shape": [
+      9,
+      2
+    ],
+    "sha256": "3aabb1b187790a5a9db01a51ce403d0f98e3847f84249792239896c22f234efe"
+  }
+]

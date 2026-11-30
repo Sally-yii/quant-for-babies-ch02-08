@@ -1,0 +1,57 @@
+[
+  {
+    "cell": 6,
+    "variable": "prices",
+    "path": "results/tables/ch07/cell006_prices.csv",
+    "shape": [
+      774
+    ],
+    "sha256": "226addcd928653c16fb05af92573bc37ac8af95c6664add74e38ec59db2633d9"
+  },
+  {
+    "cell": 6,
+    "variable": "returns",
+    "path": "results/tables/ch07/cell006_returns.csv",
+    "shape": [
+      773
+    ],
+    "sha256": "f4ce06e21f3d413a0b306fa423a16f2c85a131f96c8a0c736c7f0a9807343db9"
+  },
+  {
+    "cell": 6,
+    "variable": "equity",
+    "path": "results/tables/ch07/cell006_equity.csv",
+    "shape": [
+      773
+    ],
+    "sha256": "7eb55a7d0f9bf911bcddbaf2bead1a68dfb6be9b2b713576360cb67a02f07d7e"
+  },
+  {
+    "cell": 6,
+    "variable": "drawdown",
+    "path": "results/tables/ch07/cell006_drawdown.csv",
+    "shape": [
+      773
+    ],
+    "sha256": "e1991d8cd1bc3b32c0b33bc222994c34bf11c92774f56f678f40e26be68235db"
+  },
+  {
+    "cell": 8,
+    "variable": "running_peak",
+    "path": "results/tables/ch07/cell008_running_peak.csv",
+    "shape": [
+      773
+    ],
+    "sha256": "5ae137bf7498aef7f8491c5a8d74949a481d092b0e4d30c428f418e4f68b8268"
+  },
+  {
+    "cell": 10,
+    "variable": "df",
+    "path": "results/tables/ch07/cell010_df.csv",
+    "shape": [
+      754,
+      9
+    ],
+    "sha256": "5607341c8fa08109a226448cccf7d6ac086a592666ed21b063daed264b664c4b"
+  }
+]

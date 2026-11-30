@@ -1,0 +1,110 @@
+{
+  "network": "External requests blocked",
+  "report": [
+    {
+      "file": "results/html/ch02.html",
+      "images": 6,
+      "all_images_loaded": true
+    },
+    {
+      "file": "results/html/ch03.html",
+      "images": 6,
+      "all_images_loaded": true
+    },
+    {
+      "file": "results/html/ch04.html",
+      "images": 4,
+      "all_images_loaded": true
+    },
+    {
+      "file": "results/html/ch05.html",
+      "images": 7,
+      "all_images_loaded": true
+    },
+    {
+      "file": "results/html/ch06.html",
+      "images": 1,
+      "all_images_loaded": true
+    },
+    {
+      "file": "results/html/ch06_native.html",
+      "images": 1,
+      "all_images_loaded": true
+    },
+    {
+      "file": "results/html/ch07.html",
+      "images": 2,
+      "all_images_loaded": true
+    },
+    {
+      "file": "results/html/ch07_native.html",
+      "images": 2,
+      "all_images_loaded": true
+    },
+    {
+      "file": "results/html/ch08.html",
+      "images": 3,
+      "all_images_loaded": true
+    },
+    {
+      "file": "results/html/ch08_native.html",
+      "images": 3,
+      "all_images_loaded": true
+    },
+    {
+      "file": "interactive/beta-demo.html",
+      "clicked": [
+        "btnPlay",
+        "btnPause",
+        "btnStep",
+        "btnReset"
+      ],
+      "js_errors": []
+    },
+    {
+      "file": "interactive/daily-return-demo.html",
+      "clicked": [
+        "btnPlay",
+        "btnPause",
+        "btnStep",
+        "btnReset"
+      ],
+      "js_errors": []
+    },
+    {
+      "file": "interactive/population-variance-demo.html",
+      "clicked": [
+        "btnPlay",
+        "btnPause",
+        "btnStep",
+        "btnReset"
+      ],
+      "js_errors": []
+    },
+    {
+      "file": "interactive/sharpe-ratio-demo.html",
+      "clicked": [
+        "btnPlay",
+        "btnPause",
+        "btnStep",
+        "btnReset"
+      ],
+      "js_errors": []
+    },
+    {
+      "file": "interactive/std-dev-demo.html",
+      "clicked": [
+        "btnPlay",
+        "btnPause",
+        "btnStep",
+        "btnReset"
+      ],
+      "js_errors": []
+    },
+    {
+      "file": "interactive/variance-formulas-demo.html",
+      "clicked": [],
+      "js_errors": []
+    }
+  ]
+}

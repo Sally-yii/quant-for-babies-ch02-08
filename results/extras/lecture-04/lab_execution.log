@@ -1,0 +1,37 @@
+{
+  "data_kind": "SIMULATION_ONLY_NOT_REAL_A_SHARE_RESULTS",
+  "grid_rows": 640,
+  "valid_ic_dates": 40,
+  "snapshot_date": "2024-03-25",
+  "snapshot_common_n": 7,
+  "formal_split_usable_pairs": {
+    "development": 0,
+    "validation": 0,
+    "test": 0
+  },
+  "checks": {
+    "manual_rank_ic_0_8": true,
+    "exhaustive_permutation_16_of_120": true,
+    "ties_use_average_ranks": true,
+    "constant_factor_and_label_undefined": true,
+    "missing_pairs_and_min_n": true,
+    "zero_sd_icir_is_missing": true,
+    "last_twenty_labels_missing": true,
+    "future_gap_propagates_without_fill": true,
+    "future_shift_stays_within_stock": true,
+    "same_pair_sample_for_all_factors": true,
+    "quintile_counts_match_common_sample": true,
+    "tied_values_not_split_arbitrarily": true,
+    "fixed_splits_purge_cross_boundary_labels": true,
+    "insufficient_formal_splits_reported": true,
+    "icir_stability_arrays_match_statistics": true,
+    "future_changes_preserve_past_factors": true,
+    "nonoverlap_grid_predeclared": true,
+    "complete_unique_640_row_grid": true,
+    "common_quintile_calendar_is_rule_intersection": true
+  }
+}
+C:\Users\Lenovo\Documents\Codex\2026-11-06\github-thresholdnnis-quant-for-babies-https\outputs\quant-for-babies-ch02-08\extras\lecture-03\factor_lab.py:120: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  result["in_universe"] = result["in_universe"].fillna(True).astype(bool)
+C:\Users\Lenovo\Documents\Codex\2026-11-06\github-thresholdnnis-quant-for-babies-https\outputs\quant-for-babies-ch02-08\extras\lecture-03\factor_lab.py:120: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  result["in_universe"] = result["in_universe"].fillna(True).astype(bool)

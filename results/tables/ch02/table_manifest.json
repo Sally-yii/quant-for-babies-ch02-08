@@ -1,0 +1,105 @@
+[
+  {
+    "cell": 5,
+    "variable": "aapl",
+    "path": "results/tables/ch02/cell005_aapl.csv",
+    "shape": [
+      250,
+      5
+    ],
+    "sha256": "d96624e4295fbe056dcf4dd213d630c3e73fb85506f95e7a3b3f9deaf9d44d6c"
+  },
+  {
+    "cell": 7,
+    "variable": "sample",
+    "path": "results/tables/ch02/cell007_sample.csv",
+    "shape": [
+      8,
+      5
+    ],
+    "sha256": "e0804a98412d9377b80f5c1c3580c23e00e673ba0600c3990664355bc0ef8284"
+  },
+  {
+    "cell": 7,
+    "variable": "row",
+    "path": "results/tables/ch02/cell007_row.csv",
+    "shape": [
+      5
+    ],
+    "sha256": "21475046f21e478c08bee4530a3c3a616a1102f88d9cbb67804b69e4f77dd02f"
+  },
+  {
+    "cell": 11,
+    "variable": "df",
+    "path": "results/tables/ch02/cell011_df.csv",
+    "shape": [
+      250,
+      2
+    ],
+    "sha256": "d2fcfa7b24b54372a6aa313f706ce69d17f93d363aeb8dc3979211b70193f723"
+  },
+  {
+    "cell": 11,
+    "variable": "row_today",
+    "path": "results/tables/ch02/cell011_row_today.csv",
+    "shape": [
+      2
+    ],
+    "sha256": "3353a7f886a797ed96fdfaa40062de62cb7a01dac00321406c8337c3e83136be"
+  },
+  {
+    "cell": 11,
+    "variable": "row_yesterday",
+    "path": "results/tables/ch02/cell011_row_yesterday.csv",
+    "shape": [
+      2
+    ],
+    "sha256": "3a2edd0845391c0c5f2fa5943db7ede21e534d9ea60c9278eecea9c6f70c3f64"
+  },
+  {
+    "cell": 13,
+    "variable": "rets",
+    "path": "results/tables/ch02/cell013_rets.csv",
+    "shape": [
+      249
+    ],
+    "sha256": "aef1e8eec157972afb66f37f99156cb0b42a33c362642659eb647f87064c6550"
+  },
+  {
+    "cell": 14,
+    "variable": "cum_return",
+    "path": "results/tables/ch02/cell014_cum_return.csv",
+    "shape": [
+      249
+    ],
+    "sha256": "135376fe03da27d928266c6eb7540c07c7f13da94d5a26bcac583aee76471942"
+  },
+  {
+    "cell": 16,
+    "variable": "data",
+    "path": "results/tables/ch02/cell016_data.csv",
+    "shape": [
+      250,
+      5
+    ],
+    "sha256": "6b6461b7aec43d98ff8488874a32e8f2024f1296e677d748fbd4a4d23eeed3d3"
+  },
+  {
+    "cell": 16,
+    "variable": "vol",
+    "path": "results/tables/ch02/cell016_vol.csv",
+    "shape": [
+      3
+    ],
+    "sha256": "8bf5ca81d76f757ed97cfd47f33c37d004afaf5a2f910ff93126e2f9e4635d10"
+  },
+  {
+    "cell": 17,
+    "variable": "series",
+    "path": "results/tables/ch02/cell017_series.csv",
+    "shape": [
+      249
+    ],
+    "sha256": "bca8837ccfe925b7ec0b1640ae1be0c5f0b4403ae579b2a573f85fd39a197830"
+  }
+]

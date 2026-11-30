@@ -1,0 +1,186 @@
+[
+  {
+    "cell": 7,
+    "variable": "path_table",
+    "path": "results/tables/ch05/cell007_path_table.csv",
+    "shape": [
+      5,
+      2
+    ],
+    "sha256": "040a9be004fdfc8b26276b92650d9106720c43733ff0d4200b17df94f8dfd212"
+  },
+  {
+    "cell": 14,
+    "variable": "raw",
+    "path": "results/tables/ch05/cell014_raw.csv",
+    "shape": [
+      250,
+      5
+    ],
+    "sha256": "5b55d0a0849dd6993741b05833e4ff7d303364d6d71449d554458286428a9615"
+  },
+  {
+    "cell": 14,
+    "variable": "df",
+    "path": "results/tables/ch05/cell014_df.csv",
+    "shape": [
+      249,
+      3
+    ],
+    "sha256": "d5e3215dfe78bb998804df1da98e5e39b39eebcb0819807e5d5263217a3d148a"
+  },
+  {
+    "cell": 18,
+    "variable": "r_a",
+    "path": "results/tables/ch05/cell018_r_a.csv",
+    "shape": [
+      4
+    ],
+    "sha256": "3e16b1f2d2c632f3d7ee02580b3e13495c6ffc7210d16e6ad9276f97c42834ad"
+  },
+  {
+    "cell": 18,
+    "variable": "r_b",
+    "path": "results/tables/ch05/cell018_r_b.csv",
+    "shape": [
+      4
+    ],
+    "sha256": "4c16d1488d57006de7965ba8cd1cdd575aacc67f2f01b8e142533d850a9220a8"
+  },
+  {
+    "cell": 22,
+    "variable": "multi_raw",
+    "path": "results/tables/ch05/cell022_multi_raw.csv",
+    "shape": [
+      500,
+      15
+    ],
+    "sha256": "5eea8badda4a632a76ace11ddb926c63f133c5a59c65fcb5e6680c00f2084b99"
+  },
+  {
+    "cell": 22,
+    "variable": "multi_close",
+    "path": "results/tables/ch05/cell022_multi_close.csv",
+    "shape": [
+      500,
+      3
+    ],
+    "sha256": "0669a7a0c0b9eacfc60f1ba882074fc1c7fdd4ceed26cc47aa54a62409d83f77"
+  },
+  {
+    "cell": 22,
+    "variable": "multi_rets",
+    "path": "results/tables/ch05/cell022_multi_rets.csv",
+    "shape": [
+      499,
+      3
+    ],
+    "sha256": "bb5a77079c2cfbdca60d0759af8b7f3be2f5b565e8b4f2805d412686e75e6e79"
+  },
+  {
+    "cell": 22,
+    "variable": "r",
+    "path": "results/tables/ch05/cell022_r.csv",
+    "shape": [
+      499
+    ],
+    "sha256": "8b8172abcd8efc9c8a2f0be9e6788abfe325058b009d930f05d11bf2f2142101"
+  },
+  {
+    "cell": 22,
+    "variable": "vol_table",
+    "path": "results/tables/ch05/cell022_vol_table.csv",
+    "shape": [
+      3,
+      4
+    ],
+    "sha256": "a6d982727d97fb8952d1149766cdc7de1a2477aaa97b9e494c21263590ec7a76"
+  },
+  {
+    "cell": 30,
+    "variable": "exp_raw",
+    "path": "results/tables/ch05/cell030_exp_raw.csv",
+    "shape": [
+      500,
+      8
+    ],
+    "sha256": "112a61a2e52ed09a3dd5b35629a30c3cb2fdf771479e8fbb17ceb84e48fda6a3"
+  },
+  {
+    "cell": 30,
+    "variable": "exp_rets",
+    "path": "results/tables/ch05/cell030_exp_rets.csv",
+    "shape": [
+      499,
+      8
+    ],
+    "sha256": "d6b225b220e9a858a539ceb162b283c018f1242150a8de6daa190b10c851795b"
+  },
+  {
+    "cell": 34,
+    "variable": "lv1_raw",
+    "path": "results/tables/ch05/cell034_lv1_raw.csv",
+    "shape": [
+      250,
+      5
+    ],
+    "sha256": "1b99c82fa07f287482645b622116950301c51de787fecb43b4cee25d2a95aec8"
+  },
+  {
+    "cell": 34,
+    "variable": "lv1_ret",
+    "path": "results/tables/ch05/cell034_lv1_ret.csv",
+    "shape": [
+      249
+    ],
+    "sha256": "37ecfa72970b5e39fd61debd79e77f769b1d5ff9a65d28d8eef77df28b7de524"
+  },
+  {
+    "cell": 34,
+    "variable": "lv2_raw",
+    "path": "results/tables/ch05/cell034_lv2_raw.csv",
+    "shape": [
+      250,
+      4
+    ],
+    "sha256": "e39bde6e377aa9d6a7c71b11af6ebe14aa77da69993e7d4b07dc8b2e1dc99567"
+  },
+  {
+    "cell": 34,
+    "variable": "lv2_rets",
+    "path": "results/tables/ch05/cell034_lv2_rets.csv",
+    "shape": [
+      249,
+      4
+    ],
+    "sha256": "7a4081895b861c36c305c2dc24a0b19baacffa5ea1a2528381b5b5fc2eea4726"
+  },
+  {
+    "cell": 34,
+    "variable": "lv2_vols",
+    "path": "results/tables/ch05/cell034_lv2_vols.csv",
+    "shape": [
+      4
+    ],
+    "sha256": "1b49de1df1fdadb7726e9cd0245e91e2f35fd4b3bd466886be49d938ac4b8f41"
+  },
+  {
+    "cell": 34,
+    "variable": "cand_raw",
+    "path": "results/tables/ch05/cell034_cand_raw.csv",
+    "shape": [
+      250,
+      8
+    ],
+    "sha256": "a547fb3dbe929d96ca9059edbff7318b5c8ef43f781171e9ddb2955d9c96bd5a"
+  },
+  {
+    "cell": 34,
+    "variable": "cand_vols",
+    "path": "results/tables/ch05/cell034_cand_vols.csv",
+    "shape": [
+      8
+    ],
+    "sha256": "d512454c5c9f211898255c78429fdb7bdef28a81685d3e5f363ee4472d18d4c6"
+  }
+]

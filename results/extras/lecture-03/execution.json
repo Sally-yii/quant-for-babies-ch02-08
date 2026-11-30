@@ -1,0 +1,11 @@
+{
+  "lecture": 3,
+  "lab": "extras/lecture-03/factor_lab.py",
+  "plot": "extras/lecture-03/plot_factors.py",
+  "notebook": "notebooks/extra03.executed.ipynb",
+  "checks_passed": 16,
+  "all_checks_passed": true,
+  "png_figures": 2,
+  "executed_cells": 4,
+  "errors": []
+}

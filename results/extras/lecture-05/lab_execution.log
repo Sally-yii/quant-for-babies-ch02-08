@@ -1,0 +1,61 @@
+{
+  "data_kind": "SIMULATION_ONLY_NOT_REAL_A_SHARE_RESULTS",
+  "grid_rows": 640,
+  "executable_signals": 3,
+  "multi_base_order_status_counts": {
+    "filled": 7,
+    "synthetic_open_auction_halt": 1,
+    "synthetic_buy_blocked": 1,
+    "synthetic_sell_blocked": 1,
+    "partial_cash_limit": 1,
+    "cash_below_one_lot": 1
+  },
+  "multi_base_metrics": {
+    "strategy": "multi",
+    "scenario": "base",
+    "n_periods": 80,
+    "total_return": 0.1158095571676121,
+    "annualized_return": 0.4122407612673369,
+    "annualized_vol": 0.047997200189211775,
+    "sharpe": 7.220201126962487,
+    "max_drawdown": -0.023709049198104792,
+    "annualization_days": 252,
+    "daily_risk_free": 0.0,
+    "sample_sd_ddof": 1,
+    "metric_note": "80 simulated periods including cash warmup; short sample, not an OOS claim",
+    "total_commission": 731.3115608440212,
+    "total_sell_tax": 360.82569931029263,
+    "total_slippage_cost": 1218.604305456297,
+    "total_trade_cost": 2310.741565610611,
+    "total_gross_turnover": 2.3035663952610648,
+    "filled_trades": 8
+  },
+  "checks": {
+    "unchanged_complete_factor_grid_and_missing_prices": true,
+    "raw_equals_adjusted_only_in_no_corporate_action_simulation": true,
+    "three_monthly_executions_terminal_snapshot_not_executed": true,
+    "cash_never_negative": true,
+    "integer_lots_and_long_only": true,
+    "signals_execute_at_next_open_only": true,
+    "cash_warmup_not_backdated": true,
+    "daily_nav_cash_shares_reconcile": true,
+    "nav_cumprod_matches_ledger": true,
+    "opening_equity_loses_costs_exactly_once": true,
+    "gross_turnover_matches_filled_mid_notional": true,
+    "drawdown_includes_initial_one": true,
+    "no_sale_of_same_day_new_purchases": true,
+    "actual_orders_exercise_auction_buy_and_sell_blocks": true,
+    "missing_close_valuation_flagged_without_factor_fill": true,
+    "zero_cost_is_full_separate_ledger_rerun": true,
+    "constant_returns_and_initial_loss_metric_edges": true,
+    "independent_two_stock_cost_example": true,
+    "future_changes_do_not_rewrite_past_factors_or_current_open": true,
+    "future_changes_preserve_past_targets_and_ledger": true,
+    "fixed_split_matured_xy_counts_remain_zero": true,
+    "common_signal_candidates_and_same_execution_rules": true
+  }
+}
+C:\Users\Lenovo\Documents\Codex\2026-11-06\github-thresholdnnis-quant-for-babies-https\outputs\quant-for-babies-ch02-08\extras\lecture-03\factor_lab.py:120: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  result["in_universe"] = result["in_universe"].fillna(True).astype(bool)
+C:\Users\Lenovo\Documents\Codex\2026-11-06\github-thresholdnnis-quant-for-babies-https\outputs\quant-for-babies-ch02-08\extras\lecture-03\factor_lab.py:120: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  result["in_universe"] = result["in_universe"].fillna(True).astype(bool)

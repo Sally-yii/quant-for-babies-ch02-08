@@ -1,0 +1,1779 @@
+[
+  {
+    "block": 14,
+    "query": "-- 01 只取本问题需要的列\nSELECT symbol, trade_date, close, volume\n-- 02 指定行情表\nFROM prices\n-- 03 先选择股票，再选择日期范围；BETWEEN 包含两个端点\nWHERE symbol = 'SIM001'\n  AND trade_date BETWEEN '2024-01-01' AND '2024-02-29'\n-- 04 显式排序，不依赖数据库碰巧返回的顺序\nORDER BY trade_date ASC;",
+    "rows": 36,
+    "values": [
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-02",
+        "close": 9.94,
+        "volume": 10000
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-03",
+        "close": 10.03,
+        "volume": 10100
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-04",
+        "close": 10.12,
+        "volume": 10200
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-05",
+        "close": 10.21,
+        "volume": 10300
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-08",
+        "close": 10.3,
+        "volume": 10400
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-09",
+        "close": 10.24,
+        "volume": 10500
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-10",
+        "close": 10.33,
+        "volume": 10600
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-12",
+        "close": 10.51,
+        "volume": 10800
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-15",
+        "close": 10.6,
+        "volume": 10900
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-16",
+        "close": 10.54,
+        "volume": 11000
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-17",
+        "close": 10.63,
+        "volume": 11100
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-23",
+        "close": 10.84,
+        "volume": 11500
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-24",
+        "close": 10.93,
+        "volume": 11600
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-25",
+        "close": 11.02,
+        "volume": 11700
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-26",
+        "close": 11.11,
+        "volume": 11800
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-29",
+        "close": 11.2,
+        "volume": 11900
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-30",
+        "close": 11.14,
+        "volume": 12000
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-31",
+        "close": 11.23,
+        "volume": 12100
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-01",
+        "close": 11.32,
+        "volume": 12200
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-02",
+        "close": 11.41,
+        "volume": 12300
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-05",
+        "close": 11.5,
+        "volume": 12400
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-06",
+        "close": 11.44,
+        "volume": 12500
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-07",
+        "close": 11.53,
+        "volume": 12600
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-08",
+        "close": 11.62,
+        "volume": 12700
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-09",
+        "close": 11.71,
+        "volume": 12800
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-12",
+        "close": 11.8,
+        "volume": 12900
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-13",
+        "close": 11.74,
+        "volume": 13000
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-14",
+        "close": 11.83,
+        "volume": 13100
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-15",
+        "close": 11.92,
+        "volume": 13200
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-16",
+        "close": 12.01,
+        "volume": 13300
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-19",
+        "close": 12.1,
+        "volume": 13400
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-20",
+        "close": 12.04,
+        "volume": 13500
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-21",
+        "close": 12.13,
+        "volume": 13600
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-22",
+        "close": 12.22,
+        "volume": 13700
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-23",
+        "close": 12.31,
+        "volume": 13800
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-26",
+        "close": 12.4,
+        "volume": 13900
+      }
+    ]
+  },
+  {
+    "block": 16,
+    "query": "-- 01 每只股票输出一行，给计算结果起一个清晰名字\nSELECT symbol,\n       COUNT(*) AS n_rows,\n       COUNT(amount) AS n_amount,\n       MIN(trade_date) AS first_date,\n       MAX(trade_date) AS last_date,\n       AVG(amount) AS avg_amount\n-- 02 WHERE 在分组之前筛选原始行\nFROM prices\nWHERE trade_date >= '2024-01-01'\n-- 03 按代码形成分组\nGROUP BY symbol\n-- 04 HAVING 在分组之后筛选统计结果\nHAVING COUNT(*) >= 20\n-- 05 稳定排序；平均成交额相同时用代码决定先后\nORDER BY avg_amount DESC, symbol ASC;",
+    "rows": 2,
+    "values": [
+      {
+        "symbol": "SIM002",
+        "n_rows": 37,
+        "n_amount": 37,
+        "first_date": "2024-01-02",
+        "last_date": "2024-02-26",
+        "avg_amount": 297623.5675675676
+      },
+      {
+        "symbol": "SIM001",
+        "n_rows": 36,
+        "n_amount": 36,
+        "first_date": "2024-01-02",
+        "last_date": "2024-02-26",
+        "avg_amount": 135930.8055555556
+      }
+    ]
+  },
+  {
+    "block": 17,
+    "query": "-- 01 p 和 s 是两张表的短别名，用来说明字段来自哪里\nSELECT p.symbol, p.trade_date, p.close,\n       s.name, s.industry\n-- 02 prices 放在左侧，它的行需要保留\nFROM prices AS p\n-- 03 按证券代码匹配右表，匹配不到时右侧字段为 NULL\nLEFT JOIN securities AS s ON p.symbol = s.symbol\n-- 04 这里只筛左表条件，不把缺失的右表记录排除\nWHERE p.trade_date >= '2024-01-01'\nORDER BY p.symbol, p.trade_date;",
+    "rows": 73,
+    "values": [
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-02",
+        "close": 9.94,
+        "name": "模拟甲",
+        "industry": "模拟制造"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-03",
+        "close": 10.03,
+        "name": "模拟甲",
+        "industry": "模拟制造"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-04",
+        "close": 10.12,
+        "name": "模拟甲",
+        "industry": "模拟制造"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-05",
+        "close": 10.21,
+        "name": "模拟甲",
+        "industry": "模拟制造"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-08",
+        "close": 10.3,
+        "name": "模拟甲",
+        "industry": "模拟制造"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-09",
+        "close": 10.24,
+        "name": "模拟甲",
+        "industry": "模拟制造"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-10",
+        "close": 10.33,
+        "name": "模拟甲",
+        "industry": "模拟制造"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-12",
+        "close": 10.51,
+        "name": "模拟甲",
+        "industry": "模拟制造"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-15",
+        "close": 10.6,
+        "name": "模拟甲",
+        "industry": "模拟制造"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-16",
+        "close": 10.54,
+        "name": "模拟甲",
+        "industry": "模拟制造"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-17",
+        "close": 10.63,
+        "name": "模拟甲",
+        "industry": "模拟制造"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-23",
+        "close": 10.84,
+        "name": "模拟甲",
+        "industry": "模拟制造"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-24",
+        "close": 10.93,
+        "name": "模拟甲",
+        "industry": "模拟制造"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-25",
+        "close": 11.02,
+        "name": "模拟甲",
+        "industry": "模拟制造"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-26",
+        "close": 11.11,
+        "name": "模拟甲",
+        "industry": "模拟制造"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-29",
+        "close": 11.2,
+        "name": "模拟甲",
+        "industry": "模拟制造"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-30",
+        "close": 11.14,
+        "name": "模拟甲",
+        "industry": "模拟制造"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-31",
+        "close": 11.23,
+        "name": "模拟甲",
+        "industry": "模拟制造"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-01",
+        "close": 11.32,
+        "name": "模拟甲",
+        "industry": "模拟制造"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-02",
+        "close": 11.41,
+        "name": "模拟甲",
+        "industry": "模拟制造"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-05",
+        "close": 11.5,
+        "name": "模拟甲",
+        "industry": "模拟制造"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-06",
+        "close": 11.44,
+        "name": "模拟甲",
+        "industry": "模拟制造"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-07",
+        "close": 11.53,
+        "name": "模拟甲",
+        "industry": "模拟制造"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-08",
+        "close": 11.62,
+        "name": "模拟甲",
+        "industry": "模拟制造"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-09",
+        "close": 11.71,
+        "name": "模拟甲",
+        "industry": "模拟制造"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-12",
+        "close": 11.8,
+        "name": "模拟甲",
+        "industry": "模拟制造"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-13",
+        "close": 11.74,
+        "name": "模拟甲",
+        "industry": "模拟制造"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-14",
+        "close": 11.83,
+        "name": "模拟甲",
+        "industry": "模拟制造"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-15",
+        "close": 11.92,
+        "name": "模拟甲",
+        "industry": "模拟制造"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-16",
+        "close": 12.01,
+        "name": "模拟甲",
+        "industry": "模拟制造"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-19",
+        "close": 12.1,
+        "name": "模拟甲",
+        "industry": "模拟制造"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-20",
+        "close": 12.04,
+        "name": "模拟甲",
+        "industry": "模拟制造"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-21",
+        "close": 12.13,
+        "name": "模拟甲",
+        "industry": "模拟制造"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-22",
+        "close": 12.22,
+        "name": "模拟甲",
+        "industry": "模拟制造"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-23",
+        "close": 12.31,
+        "name": "模拟甲",
+        "industry": "模拟制造"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-26",
+        "close": 12.4,
+        "name": "模拟甲",
+        "industry": "模拟制造"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-01-02",
+        "close": 19.94,
+        "name": "模拟乙",
+        "industry": "模拟金融"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-01-03",
+        "close": 20.03,
+        "name": "模拟乙",
+        "industry": "模拟金融"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-01-04",
+        "close": 20.12,
+        "name": "模拟乙",
+        "industry": "模拟金融"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-01-05",
+        "close": 20.21,
+        "name": "模拟乙",
+        "industry": "模拟金融"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-01-08",
+        "close": 20.3,
+        "name": "模拟乙",
+        "industry": "模拟金融"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-01-09",
+        "close": 20.24,
+        "name": "模拟乙",
+        "industry": "模拟金融"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-01-10",
+        "close": 20.33,
+        "name": "模拟乙",
+        "industry": "模拟金融"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-01-11",
+        "close": 20.42,
+        "name": "模拟乙",
+        "industry": "模拟金融"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-01-12",
+        "close": 20.51,
+        "name": "模拟乙",
+        "industry": "模拟金融"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-01-15",
+        "close": 20.6,
+        "name": "模拟乙",
+        "industry": "模拟金融"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-01-17",
+        "close": 20.63,
+        "name": "模拟乙",
+        "industry": "模拟金融"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-01-18",
+        "close": 20.72,
+        "name": "模拟乙",
+        "industry": "模拟金融"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-01-19",
+        "close": 20.81,
+        "name": "模拟乙",
+        "industry": "模拟金融"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-01-22",
+        "close": 20.9,
+        "name": "模拟乙",
+        "industry": "模拟金融"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-01-25",
+        "close": 21.02,
+        "name": "模拟乙",
+        "industry": "模拟金融"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-01-26",
+        "close": 21.11,
+        "name": "模拟乙",
+        "industry": "模拟金融"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-01-29",
+        "close": 21.2,
+        "name": "模拟乙",
+        "industry": "模拟金融"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-01-30",
+        "close": 21.14,
+        "name": "模拟乙",
+        "industry": "模拟金融"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-01-31",
+        "close": 21.23,
+        "name": "模拟乙",
+        "industry": "模拟金融"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-02-01",
+        "close": 21.32,
+        "name": "模拟乙",
+        "industry": "模拟金融"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-02-02",
+        "close": 21.41,
+        "name": "模拟乙",
+        "industry": "模拟金融"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-02-05",
+        "close": 21.5,
+        "name": "模拟乙",
+        "industry": "模拟金融"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-02-06",
+        "close": 21.44,
+        "name": "模拟乙",
+        "industry": "模拟金融"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-02-07",
+        "close": 21.53,
+        "name": "模拟乙",
+        "industry": "模拟金融"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-02-08",
+        "close": 21.62,
+        "name": "模拟乙",
+        "industry": "模拟金融"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-02-09",
+        "close": 21.71,
+        "name": "模拟乙",
+        "industry": "模拟金融"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-02-12",
+        "close": 21.8,
+        "name": "模拟乙",
+        "industry": "模拟金融"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-02-13",
+        "close": 21.74,
+        "name": "模拟乙",
+        "industry": "模拟金融"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-02-14",
+        "close": 21.83,
+        "name": "模拟乙",
+        "industry": "模拟金融"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-02-15",
+        "close": 21.92,
+        "name": "模拟乙",
+        "industry": "模拟金融"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-02-16",
+        "close": 22.01,
+        "name": "模拟乙",
+        "industry": "模拟金融"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-02-19",
+        "close": 22.1,
+        "name": "模拟乙",
+        "industry": "模拟金融"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-02-20",
+        "close": 22.04,
+        "name": "模拟乙",
+        "industry": "模拟金融"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-02-21",
+        "close": 22.13,
+        "name": "模拟乙",
+        "industry": "模拟金融"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-02-22",
+        "close": 22.22,
+        "name": "模拟乙",
+        "industry": "模拟金融"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-02-23",
+        "close": 22.31,
+        "name": "模拟乙",
+        "industry": "模拟金融"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-02-26",
+        "close": 22.4,
+        "name": "模拟乙",
+        "industry": "模拟金融"
+      }
+    ]
+  },
+  {
+    "block": 18,
+    "query": "-- 01 右表代码唯一时，这个检查应返回零行\nSELECT symbol, COUNT(*) AS n\nFROM securities\nGROUP BY symbol\nHAVING COUNT(*) > 1;\n",
+    "rows": 0,
+    "values": []
+  },
+  {
+    "block": 18,
+    "query": "\n-- 02 量化统计连接后仍缺少说明的行情行数\nSELECT COUNT(*) AS unmatched_rows\nFROM prices AS p\nLEFT JOIN securities AS s ON p.symbol = s.symbol\nWHERE s.symbol IS NULL;",
+    "rows": 1,
+    "values": [
+      {
+        "unmatched_rows": 0
+      }
+    ]
+  },
+  {
+    "block": 19,
+    "query": "-- 01 CTE 是有名字的中间查询，先把上一条价格算出来\nWITH lagged AS (\n    SELECT symbol, trade_date, close,\n           LAG(close) OVER (\n               PARTITION BY symbol ORDER BY trade_date\n           ) AS prev_close\n    FROM prices\n)\n-- 02 在外层使用中间结果，明确处理第一条和零分母\nSELECT symbol, trade_date, close, prev_close,\n       CASE WHEN prev_close > 0\n            THEN 1.0 * close / prev_close - 1.0\n            ELSE NULL END AS price_return\nFROM lagged\n-- 03 日期筛选放在窗口计算之后，保留区间第一天的历史参照\nWHERE trade_date BETWEEN '2024-01-01' AND '2024-02-29'\nORDER BY symbol, trade_date;",
+    "rows": 73,
+    "values": [
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-02",
+        "close": 9.94,
+        "prev_close": null,
+        "price_return": null
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-03",
+        "close": 10.03,
+        "prev_close": 9.94,
+        "price_return": 0.009054326
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-04",
+        "close": 10.12,
+        "prev_close": 10.03,
+        "price_return": 0.0089730808
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-05",
+        "close": 10.21,
+        "prev_close": 10.12,
+        "price_return": 0.0088932806
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-08",
+        "close": 10.3,
+        "prev_close": 10.21,
+        "price_return": 0.0088148874
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-09",
+        "close": 10.24,
+        "prev_close": 10.3,
+        "price_return": -0.0058252427
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-10",
+        "close": 10.33,
+        "prev_close": 10.24,
+        "price_return": 0.0087890625
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-12",
+        "close": 10.51,
+        "prev_close": 10.33,
+        "price_return": 0.0174249758
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-15",
+        "close": 10.6,
+        "prev_close": 10.51,
+        "price_return": 0.0085632731
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-16",
+        "close": 10.54,
+        "prev_close": 10.6,
+        "price_return": -0.0056603774
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-17",
+        "close": 10.63,
+        "prev_close": 10.54,
+        "price_return": 0.0085388994
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-23",
+        "close": 10.84,
+        "prev_close": 10.63,
+        "price_return": 0.0197554092
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-24",
+        "close": 10.93,
+        "prev_close": 10.84,
+        "price_return": 0.008302583
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-25",
+        "close": 11.02,
+        "prev_close": 10.93,
+        "price_return": 0.0082342177
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-26",
+        "close": 11.11,
+        "prev_close": 11.02,
+        "price_return": 0.0081669691
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-29",
+        "close": 11.2,
+        "prev_close": 11.11,
+        "price_return": 0.0081008101
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-30",
+        "close": 11.14,
+        "prev_close": 11.2,
+        "price_return": -0.0053571429
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-31",
+        "close": 11.23,
+        "prev_close": 11.14,
+        "price_return": 0.0080789946
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-01",
+        "close": 11.32,
+        "prev_close": 11.23,
+        "price_return": 0.0080142476
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-02",
+        "close": 11.41,
+        "prev_close": 11.32,
+        "price_return": 0.00795053
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-05",
+        "close": 11.5,
+        "prev_close": 11.41,
+        "price_return": 0.0078878177
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-06",
+        "close": 11.44,
+        "prev_close": 11.5,
+        "price_return": -0.0052173913
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-07",
+        "close": 11.53,
+        "prev_close": 11.44,
+        "price_return": 0.0078671329
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-08",
+        "close": 11.62,
+        "prev_close": 11.53,
+        "price_return": 0.0078057242
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-09",
+        "close": 11.71,
+        "prev_close": 11.62,
+        "price_return": 0.0077452668
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-12",
+        "close": 11.8,
+        "prev_close": 11.71,
+        "price_return": 0.0076857387
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-13",
+        "close": 11.74,
+        "prev_close": 11.8,
+        "price_return": -0.0050847458
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-14",
+        "close": 11.83,
+        "prev_close": 11.74,
+        "price_return": 0.0076660988
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-15",
+        "close": 11.92,
+        "prev_close": 11.83,
+        "price_return": 0.0076077768
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-16",
+        "close": 12.01,
+        "prev_close": 11.92,
+        "price_return": 0.0075503356
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-19",
+        "close": 12.1,
+        "prev_close": 12.01,
+        "price_return": 0.0074937552
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-20",
+        "close": 12.04,
+        "prev_close": 12.1,
+        "price_return": -0.0049586777
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-21",
+        "close": 12.13,
+        "prev_close": 12.04,
+        "price_return": 0.0074750831
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-22",
+        "close": 12.22,
+        "prev_close": 12.13,
+        "price_return": 0.0074196208
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-23",
+        "close": 12.31,
+        "prev_close": 12.22,
+        "price_return": 0.0073649755
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-26",
+        "close": 12.4,
+        "prev_close": 12.31,
+        "price_return": 0.0073111292
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-01-02",
+        "close": 19.94,
+        "prev_close": null,
+        "price_return": null
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-01-03",
+        "close": 20.03,
+        "prev_close": 19.94,
+        "price_return": 0.0045135406
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-01-04",
+        "close": 20.12,
+        "prev_close": 20.03,
+        "price_return": 0.0044932601
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-01-05",
+        "close": 20.21,
+        "prev_close": 20.12,
+        "price_return": 0.004473161
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-01-08",
+        "close": 20.3,
+        "prev_close": 20.21,
+        "price_return": 0.004453241
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-01-09",
+        "close": 20.24,
+        "prev_close": 20.3,
+        "price_return": -0.002955665
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-01-10",
+        "close": 20.33,
+        "prev_close": 20.24,
+        "price_return": 0.0044466403
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-01-11",
+        "close": 20.42,
+        "prev_close": 20.33,
+        "price_return": 0.0044269552
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-01-12",
+        "close": 20.51,
+        "prev_close": 20.42,
+        "price_return": 0.0044074437
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-01-15",
+        "close": 20.6,
+        "prev_close": 20.51,
+        "price_return": 0.0043881034
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-01-17",
+        "close": 20.63,
+        "prev_close": 20.6,
+        "price_return": 0.0014563107
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-01-18",
+        "close": 20.72,
+        "prev_close": 20.63,
+        "price_return": 0.0043625788
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-01-19",
+        "close": 20.81,
+        "prev_close": 20.72,
+        "price_return": 0.0043436293
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-01-22",
+        "close": 20.9,
+        "prev_close": 20.81,
+        "price_return": 0.0043248438
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-01-25",
+        "close": 21.02,
+        "prev_close": 20.9,
+        "price_return": 0.0057416268
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-01-26",
+        "close": 21.11,
+        "prev_close": 21.02,
+        "price_return": 0.0042816365
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-01-29",
+        "close": 21.2,
+        "prev_close": 21.11,
+        "price_return": 0.0042633823
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-01-30",
+        "close": 21.14,
+        "prev_close": 21.2,
+        "price_return": -0.0028301887
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-01-31",
+        "close": 21.23,
+        "prev_close": 21.14,
+        "price_return": 0.0042573321
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-02-01",
+        "close": 21.32,
+        "prev_close": 21.23,
+        "price_return": 0.004239284
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-02-02",
+        "close": 21.41,
+        "prev_close": 21.32,
+        "price_return": 0.0042213884
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-02-05",
+        "close": 21.5,
+        "prev_close": 21.41,
+        "price_return": 0.0042036432
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-02-06",
+        "close": 21.44,
+        "prev_close": 21.5,
+        "price_return": -0.0027906977
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-02-07",
+        "close": 21.53,
+        "prev_close": 21.44,
+        "price_return": 0.0041977612
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-02-08",
+        "close": 21.62,
+        "prev_close": 21.53,
+        "price_return": 0.0041802137
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-02-09",
+        "close": 21.71,
+        "prev_close": 21.62,
+        "price_return": 0.0041628122
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-02-12",
+        "close": 21.8,
+        "prev_close": 21.71,
+        "price_return": 0.004145555
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-02-13",
+        "close": 21.74,
+        "prev_close": 21.8,
+        "price_return": -0.0027522936
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-02-14",
+        "close": 21.83,
+        "prev_close": 21.74,
+        "price_return": 0.0041398344
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-02-15",
+        "close": 21.92,
+        "prev_close": 21.83,
+        "price_return": 0.0041227668
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-02-16",
+        "close": 22.01,
+        "prev_close": 21.92,
+        "price_return": 0.0041058394
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-02-19",
+        "close": 22.1,
+        "prev_close": 22.01,
+        "price_return": 0.0040890504
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-02-20",
+        "close": 22.04,
+        "prev_close": 22.1,
+        "price_return": -0.0027149321
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-02-21",
+        "close": 22.13,
+        "prev_close": 22.04,
+        "price_return": 0.0040834846
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-02-22",
+        "close": 22.22,
+        "prev_close": 22.13,
+        "price_return": 0.0040668775
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-02-23",
+        "close": 22.31,
+        "prev_close": 22.22,
+        "price_return": 0.004050405
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-02-26",
+        "close": 22.4,
+        "prev_close": 22.31,
+        "price_return": 0.0040340654
+      }
+    ]
+  },
+  {
+    "block": 20,
+    "query": "-- 01 在每个股票分组内，按日期倒序编号\nWITH ranked AS (\n    SELECT symbol, trade_date, close,\n           ROW_NUMBER() OVER (\n               PARTITION BY symbol ORDER BY trade_date DESC\n           ) AS rn\n    FROM prices\n)\n-- 02 外层挑出每组编号为 1 的那一整行\nSELECT symbol, trade_date, close\nFROM ranked\nWHERE rn = 1\nORDER BY symbol;",
+    "rows": 2,
+    "values": [
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-26",
+        "close": 12.4
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-02-26",
+        "close": 22.4
+      }
+    ]
+  },
+  {
+    "block": 23,
+    "query": "-- 01 保留全部行情；缺少说明的 name 为 NULL\nSELECT p.symbol, p.trade_date, p.close, s.name\nFROM prices AS p\nLEFT JOIN securities AS s ON p.symbol = s.symbol\nORDER BY p.symbol, p.trade_date;\n",
+    "rows": 73,
+    "values": [
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-02",
+        "close": 9.94,
+        "name": "模拟甲"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-03",
+        "close": 10.03,
+        "name": "模拟甲"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-04",
+        "close": 10.12,
+        "name": "模拟甲"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-05",
+        "close": 10.21,
+        "name": "模拟甲"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-08",
+        "close": 10.3,
+        "name": "模拟甲"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-09",
+        "close": 10.24,
+        "name": "模拟甲"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-10",
+        "close": 10.33,
+        "name": "模拟甲"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-12",
+        "close": 10.51,
+        "name": "模拟甲"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-15",
+        "close": 10.6,
+        "name": "模拟甲"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-16",
+        "close": 10.54,
+        "name": "模拟甲"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-17",
+        "close": 10.63,
+        "name": "模拟甲"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-23",
+        "close": 10.84,
+        "name": "模拟甲"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-24",
+        "close": 10.93,
+        "name": "模拟甲"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-25",
+        "close": 11.02,
+        "name": "模拟甲"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-26",
+        "close": 11.11,
+        "name": "模拟甲"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-29",
+        "close": 11.2,
+        "name": "模拟甲"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-30",
+        "close": 11.14,
+        "name": "模拟甲"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-01-31",
+        "close": 11.23,
+        "name": "模拟甲"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-01",
+        "close": 11.32,
+        "name": "模拟甲"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-02",
+        "close": 11.41,
+        "name": "模拟甲"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-05",
+        "close": 11.5,
+        "name": "模拟甲"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-06",
+        "close": 11.44,
+        "name": "模拟甲"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-07",
+        "close": 11.53,
+        "name": "模拟甲"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-08",
+        "close": 11.62,
+        "name": "模拟甲"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-09",
+        "close": 11.71,
+        "name": "模拟甲"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-12",
+        "close": 11.8,
+        "name": "模拟甲"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-13",
+        "close": 11.74,
+        "name": "模拟甲"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-14",
+        "close": 11.83,
+        "name": "模拟甲"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-15",
+        "close": 11.92,
+        "name": "模拟甲"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-16",
+        "close": 12.01,
+        "name": "模拟甲"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-19",
+        "close": 12.1,
+        "name": "模拟甲"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-20",
+        "close": 12.04,
+        "name": "模拟甲"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-21",
+        "close": 12.13,
+        "name": "模拟甲"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-22",
+        "close": 12.22,
+        "name": "模拟甲"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-23",
+        "close": 12.31,
+        "name": "模拟甲"
+      },
+      {
+        "symbol": "SIM001",
+        "trade_date": "2024-02-26",
+        "close": 12.4,
+        "name": "模拟甲"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-01-02",
+        "close": 19.94,
+        "name": "模拟乙"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-01-03",
+        "close": 20.03,
+        "name": "模拟乙"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-01-04",
+        "close": 20.12,
+        "name": "模拟乙"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-01-05",
+        "close": 20.21,
+        "name": "模拟乙"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-01-08",
+        "close": 20.3,
+        "name": "模拟乙"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-01-09",
+        "close": 20.24,
+        "name": "模拟乙"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-01-10",
+        "close": 20.33,
+        "name": "模拟乙"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-01-11",
+        "close": 20.42,
+        "name": "模拟乙"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-01-12",
+        "close": 20.51,
+        "name": "模拟乙"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-01-15",
+        "close": 20.6,
+        "name": "模拟乙"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-01-17",
+        "close": 20.63,
+        "name": "模拟乙"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-01-18",
+        "close": 20.72,
+        "name": "模拟乙"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-01-19",
+        "close": 20.81,
+        "name": "模拟乙"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-01-22",
+        "close": 20.9,
+        "name": "模拟乙"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-01-25",
+        "close": 21.02,
+        "name": "模拟乙"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-01-26",
+        "close": 21.11,
+        "name": "模拟乙"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-01-29",
+        "close": 21.2,
+        "name": "模拟乙"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-01-30",
+        "close": 21.14,
+        "name": "模拟乙"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-01-31",
+        "close": 21.23,
+        "name": "模拟乙"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-02-01",
+        "close": 21.32,
+        "name": "模拟乙"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-02-02",
+        "close": 21.41,
+        "name": "模拟乙"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-02-05",
+        "close": 21.5,
+        "name": "模拟乙"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-02-06",
+        "close": 21.44,
+        "name": "模拟乙"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-02-07",
+        "close": 21.53,
+        "name": "模拟乙"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-02-08",
+        "close": 21.62,
+        "name": "模拟乙"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-02-09",
+        "close": 21.71,
+        "name": "模拟乙"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-02-12",
+        "close": 21.8,
+        "name": "模拟乙"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-02-13",
+        "close": 21.74,
+        "name": "模拟乙"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-02-14",
+        "close": 21.83,
+        "name": "模拟乙"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-02-15",
+        "close": 21.92,
+        "name": "模拟乙"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-02-16",
+        "close": 22.01,
+        "name": "模拟乙"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-02-19",
+        "close": 22.1,
+        "name": "模拟乙"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-02-20",
+        "close": 22.04,
+        "name": "模拟乙"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-02-21",
+        "close": 22.13,
+        "name": "模拟乙"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-02-22",
+        "close": 22.22,
+        "name": "模拟乙"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-02-23",
+        "close": 22.31,
+        "name": "模拟乙"
+      },
+      {
+        "symbol": "SIM002",
+        "trade_date": "2024-02-26",
+        "close": 22.4,
+        "name": "模拟乙"
+      }
+    ]
+  },
+  {
+    "block": 23,
+    "query": "\n-- 02 去重后报告缺少说明的证券代码\nSELECT DISTINCT p.symbol\nFROM prices AS p\nLEFT JOIN securities AS s ON p.symbol = s.symbol\nWHERE s.symbol IS NULL\nORDER BY p.symbol;\n",
+    "rows": 0,
+    "values": []
+  },
+  {
+    "block": 23,
+    "query": "\n-- 03 这两个数字应相等，前提是右表代码唯一\nSELECT (SELECT COUNT(*) FROM prices) AS before_rows,\n       (SELECT COUNT(*) FROM prices AS p\n        LEFT JOIN securities AS s ON p.symbol = s.symbol) AS after_rows;",
+    "rows": 1,
+    "values": [
+      {
+        "before_rows": 73,
+        "after_rows": 73
+      }
+    ]
+  }
+]

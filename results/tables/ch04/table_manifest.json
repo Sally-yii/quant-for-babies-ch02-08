@@ -1,0 +1,89 @@
+[
+  {
+    "cell": 6,
+    "variable": "raw",
+    "path": "results/tables/ch04/cell006_raw.csv",
+    "shape": [
+      500,
+      5
+    ],
+    "sha256": "5f373badcd1650bb0d75808e29826261521a2205d247cb0a72698729d60a2da6"
+  },
+  {
+    "cell": 6,
+    "variable": "df",
+    "path": "results/tables/ch04/cell006_df.csv",
+    "shape": [
+      500,
+      7
+    ],
+    "sha256": "1c84415ce537c83a1f70e49fa621720c34e9d3ce0285ea3a7f34f231c47cec87"
+  },
+  {
+    "cell": 6,
+    "variable": "trades",
+    "path": "results/tables/ch04/cell006_trades.csv",
+    "shape": [
+      32,
+      7
+    ],
+    "sha256": "78116986ac25636051cad530fb044bdedff8ddd96487d2b416f3044a3e3f2ff5"
+  },
+  {
+    "cell": 9,
+    "variable": "df",
+    "path": "results/tables/ch04/cell009_df.csv",
+    "shape": [
+      500,
+      15
+    ],
+    "sha256": "616c0a91b1ff3078de15072ad9184296cc8fa57a624a4f96b0e8943e59c45fbe"
+  },
+  {
+    "cell": 9,
+    "variable": "spy",
+    "path": "results/tables/ch04/cell009_spy.csv",
+    "shape": [
+      500,
+      1
+    ],
+    "sha256": "2db606cd6bd247d4f561d87fd4e9c6b036705bccf4126b5e1ff36eee35d2779f"
+  },
+  {
+    "cell": 12,
+    "variable": "recent",
+    "path": "results/tables/ch04/cell012_recent.csv",
+    "shape": [
+      236,
+      15
+    ],
+    "sha256": "728713e8f153dd828b34169fbce0d3d51725a3399a1017162c68bcbccfbae246"
+  },
+  {
+    "cell": 14,
+    "variable": "row",
+    "path": "results/tables/ch04/cell014_row.csv",
+    "shape": [
+      15
+    ],
+    "sha256": "11f7459c1244d6571d6a58e3f762f84cd1f96a5c845e79138037531491fa92ff"
+  },
+  {
+    "cell": 16,
+    "variable": "dd_strategy",
+    "path": "results/tables/ch04/cell016_dd_strategy.csv",
+    "shape": [
+      500
+    ],
+    "sha256": "1d3106685242aad043fb90039f6150bb38504519507e0468c6f733798444cf31"
+  },
+  {
+    "cell": 16,
+    "variable": "dd_buyhold",
+    "path": "results/tables/ch04/cell016_dd_buyhold.csv",
+    "shape": [
+      500
+    ],
+    "sha256": "c647a360e5cc8671c604cb441b0fea36ab93633c4828d2ef86a416f15a44545c"
+  }
+]

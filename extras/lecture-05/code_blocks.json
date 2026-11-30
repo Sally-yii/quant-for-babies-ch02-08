@@ -1,0 +1,52 @@
+[
+  {
+    "index": 0,
+    "language": "python",
+    "source": "import pandas as pd\n\n# 同一模拟截面的教学输入；此处只演示Z-score与固定方向合成\nsample = pd.DataFrame({\n    \"symbol\": [\"A\", \"B\", \"C\", \"D\"],\n    \"mom20\": [0.12, 0.04, -0.06, -0.10],\n    \"vol20\": [0.02, 0.01, 0.06, 0.04],\n    \"turn20\": [0.01, 0.02, 0.04, 0.03],\n})\nfor name in [\"mom20\", \"vol20\", \"turn20\"]:\n    s = sample[name]\n    sample[name + \"_z\"] = (s - s.mean()) / s.std(ddof=0)\nsample[\"score\"] = (sample[\"mom20_z\"] - sample[\"vol20_z\"] - sample[\"turn20_z\"]) / 3\nprint(sample[[\"symbol\", \"score\"]].round(6))\n# 仅为合成公式独立例子；完整实验还沿用第三讲MAD与有效样本检查"
+  },
+  {
+    "index": 1,
+    "language": "python",
+    "source": "import pandas as pd\n\nscores = pd.DataFrame({\"symbol\": list(\"ABCDEFGHIJ\"),\n                       \"score\": [0.8, -0.1, 0.6, 0.4, 0.2, 0.9, -0.5, 0.1, 0.3, 0.6]})\nranked = scores.dropna(subset=[\"score\"]).sort_values(\n    [\"score\", \"symbol\"], ascending=[False, True], kind=\"stable\")\nchosen = ranked.head(3).copy()\nchosen[\"target_weight\"] = 1 / len(chosen)\nprint(chosen)\n# 预先约定同分按symbol升序；选F、A、C，每只目标权重1/3"
+  },
+  {
+    "index": 2,
+    "language": "python",
+    "source": "initial_a, initial_b = 50.0, 50.0\nvalue_a = initial_a * 1.10\nvalue_b = initial_b * 1.00\nequity = value_a + value_b\nprint(round(value_a / equity, 6), round(value_b / equity, 6))\n# 0.52381、0.47619；没有再平衡就不是每天50%/50%"
+  },
+  {
+    "index": 3,
+    "language": "python",
+    "source": "import pandas as pd\n\n# 纯手算模拟：期间开始前已经持有50%/50%，期间没有再交易\nweights = pd.Series({\"A\": 0.5, \"B\": 0.5})\nasset_returns = pd.Series({\"A\": 0.02, \"B\": -0.01})\ngross = (weights * asset_returns).sum()\ncost_fraction = 0.002  # 假设总成本占同一初始权益0.20%\nnet = gross - cost_fraction\nprint(f\"gross={gross:.2%}, net={net:.2%}\")\n# gross=0.50%, net=0.30%"
+  },
+  {
+    "index": 4,
+    "language": "python",
+    "source": "import pandas as pd\n\nnet_returns = pd.Series([0.10, -0.10], dtype=\"float64\")\nnav = (1 + net_returns).cumprod()\npeak = nav.cummax().clip(lower=1.0)  # 初始净值1也是候选高点\ndrawdown = nav / peak - 1\nprint(nav.round(6).tolist())        # [1.1, 0.99]\nprint(round(float(drawdown.min()), 6))  # -0.1\nloss_first = pd.Series([0.9])\nprint((loss_first / loss_first.cummax().clip(lower=1.0) - 1).iloc[0])\n# 首期直接跌到0.9，应记-10%回撤，不能被当成新起点而记0"
+  },
+  {
+    "index": 5,
+    "language": "python",
+    "source": "import math\nimport pandas as pd\n\ndef describe_daily_returns(values, rf_daily=0.0):\n    r = pd.Series(values, dtype=\"float64\")\n    if r.empty or r.isna().any() or not r.map(math.isfinite).all() or (r <= -1).any():\n        raise ValueError(\"需完整、有限且大于-100%的日收益\")\n    excess = r - rf_daily\n    sd = r.std(ddof=1) if len(r) >= 2 else float(\"nan\")\n    excess_sd = excess.std(ddof=1) if len(r) >= 2 and excess.nunique() > 1 else float(\"nan\")\n    sharpe = math.sqrt(252) * excess.mean() / excess_sd if math.isfinite(excess_sd) and excess_sd > 0 else float(\"nan\")\n    terminal = float((1 + r).prod())\n    return {\"total_return\": terminal - 1, \"annual_return\": terminal ** (252 / len(r)) - 1,\n            \"annual_vol\": math.sqrt(252) * sd, \"sharpe\": sharpe}\n\nprint(describe_daily_returns([0.01, -0.005, 0.002, 0.0]))\nprint(describe_daily_returns([0.0, 0.0])[\"sharpe\"])  # 常量序列：缺失，不是无限优秀"
+  },
+  {
+    "index": 6,
+    "language": "python",
+    "source": "shares_a, cash = 100, 1000.0\nyesterday_close_a, today_open_a = 10.0, 11.0\nyesterday_equity = cash + shares_a * yesterday_close_a\nbefore_trade_equity = cash + shares_a * today_open_a\novernight_pnl = before_trade_equity - yesterday_equity\nprint(yesterday_equity, before_trade_equity, overnight_pnl)\n# 2000、2100、100；这是旧持仓跨过隔夜的损益"
+  },
+  {
+    "index": 8,
+    "language": "python",
+    "source": "from backtest_lab import (\n    build_inputs, make_schedule, build_signals, simulate, load_factor_module,\n)\n\nprocessed, market, calendar, provenance = build_inputs()  # 1. 因子与执行报价分开\nfactor_module, _ = load_factor_module()\nuniverse = factor_module.UNIVERSE\nschedule = make_schedule(calendar)                      # 2. 月末信号与次开盘\nscores, targets = build_signals(processed, schedule, universe)\nresult = simulate(market, targets, calendar, universe, strategy=\"multi\", scenario=\"base\")\nprint(result[\"daily\"][[\"trade_date\", \"nav\", \"cash\"]].tail())\nprint(result[\"orders\"][\"status\"].value_counts())         # 3. 同时查看未成交\nprint(result[\"metrics\"])"
+  },
+  {
+    "index": 10,
+    "language": "python",
+    "source": "import math\n\nweights = [0.5, 0.5]                                  # 1. 期间开始前生效\nreturns = [0.02, -0.01]\ngross = sum(w * r for w, r in zip(weights, returns))   # 2. 加权毛收益\ncost_ratio = 0.002                                    # 3. 已按期初资产折算\nnet = gross - cost_ratio\nend_value = 1_000_000 * (1 + net)                      # 4. 期末资产\nassert math.isclose(net, 0.003, abs_tol=1e-12)\nprint(f\"毛收益 {gross:.2%}，净收益 {net:.2%}，资产 {end_value:.0f}元\")"
+  },
+  {
+    "index": 11,
+    "language": "python",
+    "source": "import pandas as pd\n\nnav = pd.Series([1.00, 1.10, 0.99], dtype=\"float64\")   # 1. 保留初始时点\npeak = nav.cummax()                                   # 2. 当时以前的最高值\ndrawdown = nav / peak - 1                             # 3. 各时点回撤\ntotal_return = nav.iloc[-1] / nav.iloc[0] - 1\nprint(f\"累计收益 {total_return:.2%}，最大回撤 {drawdown.min():.2%}\")\n\nfirst_loss = pd.Series([1.00, 0.90, 0.99])             # 4. 首期就下跌\nassert abs((first_loss / first_loss.cummax() - 1).min() + 0.10) < 1e-12\n# 预期：累计收益 -1.00%，最大回撤 -10.00%"
+  }
+]

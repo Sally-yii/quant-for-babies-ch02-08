@@ -1,0 +1,11 @@
+{
+  "lecture": 4,
+  "lab": "extras/lecture-04/evaluation_lab.py",
+  "plot": "extras/lecture-04/plot_evaluation.py",
+  "notebook": "notebooks/extra04.executed.ipynb",
+  "checks_passed": 19,
+  "all_checks_passed": true,
+  "png_figures": 5,
+  "executed_cells": 4,
+  "errors": []
+}

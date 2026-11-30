@@ -1,0 +1,2 @@
+formula_two_asset_volatility,observed_two_asset_volatility,four_asset_portfolio_volatility,average_single_asset_volatility,diversification_bound_holds
+0.22060502720629976,0.2206050272062998,0.16352144229114082,0.24967966475321085,True

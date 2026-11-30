@@ -1,0 +1,4 @@
+split,start_index,stop_index_exclusive,start_date,end_date,n_dates,n_rows,feature_ready_rows,mature_label_rows,usable_factor_label_rows,dates_with_at_least_five_pairs,status
+development,0,40,2024-01-02,2024-02-26,40,320,134,139,0,0,insufficient_matured_pairs
+validation,40,60,2024-02-27,2024-03-25,20,160,119,0,0,0,insufficient_matured_pairs
+test,60,80,2024-03-26,2024-04-22,20,160,154,0,0,0,insufficient_matured_pairs

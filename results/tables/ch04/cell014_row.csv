@@ -1,0 +1,16 @@
+,2026-11-06
+Close,342.37
+MA5,341.254
+MA20,343.38424999999995
+signal,0
+position,0
+position_change,0.0
+action,
+ret,-0.005229973559578105
+strategy_ret,-0.0
+buyhold_ret,-0.005229973559578105
+SPY_Close,735.29
+market_ret,0.003124147339699901
+nav_strategy,0.942234656960533
+nav_buyhold,1.5207657797716827
+nav_market,1.2575551823334428

@@ -1,0 +1,17 @@
+{
+  "python": "3.13.5",
+  "platform": "Windows-11-10.0.22621-SP0",
+  "packages": {
+    "numpy": "2.1.3",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.0",
+    "yfinance": "1.7.0",
+    "requests": "2.32.3",
+    "nbformat": "5.10.4",
+    "nbclient": "0.10.2",
+    "ipykernel": "6.29.5",
+    "nbconvert": "7.16.6",
+    "akshare": "1.20.35"
+  },
+  "run_date": "2026-11-08"
+}

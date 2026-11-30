@@ -1,0 +1,67 @@
+[
+  {
+    "index": 0,
+    "language": "python",
+    "source": "# panel已按symbol、trade_date排序，并对齐同一完整交易日期网格\ng = panel.groupby(\"symbol\", sort=False)\npanel[\"label_end_date\"] = g[\"trade_date\"].shift(-20)  # 1. 未来标签何时成熟\npanel[\"future_return_20\"] = g[\"adj_close\"].transform(\n    lambda s: (s.shift(-20) / s - 1).where(\n        s.rolling(21, min_periods=1).count().shift(-20).eq(21)))"
+  },
+  {
+    "index": 1,
+    "language": "python",
+    "source": "import pandas as pd\nfrom scipy.stats import spearmanr\n\nsample = pd.DataFrame({\n    \"factor\": [0.12, 0.04, -0.03, 0.08, 0.01],\n    \"future_return\": [0.05, -0.01, -0.04, 0.07, 0.02],\n})\npairs = sample.replace([float(\"inf\"), float(\"-inf\")], float(\"nan\")).dropna()\nif len(pairs) < 5 or pairs[\"factor\"].nunique() < 2 or pairs[\"future_return\"].nunique() < 2:\n    ic = float(\"nan\")\nelse:\n    result = spearmanr(pairs[\"factor\"], pairs[\"future_return\"])\n    ic = float(result.statistic)\nprint(round(ic, 6))  # 模拟案例约0.8；不是显著性或投资结论"
+  },
+  {
+    "index": 2,
+    "language": "python",
+    "source": "# panel是完整实操返回的标签表；所有因子共享同日配对样本\nfrom scipy.stats import spearmanr\nimport pandas as pd\n\nscore_cols = [\"mom20_score\", \"vol20_score\", \"turn20_score\"]\nrows = []\nfor date, group in panel.groupby(\"trade_date\", sort=True):\n    common = group[score_cols + [\"future_return_20\"]].replace(\n        [float(\"inf\"), float(\"-inf\")], float(\"nan\")).dropna()\n    for score in score_cols:\n        enough = len(common) >= 5\n        varied = common[score].nunique() > 1 and common[\"future_return_20\"].nunique() > 1\n        ic = float(spearmanr(common[score], common[\"future_return_20\"]).statistic) if enough and varied else float(\"nan\")\n        rows.append({\"trade_date\": date, \"factor\": score, \"n\": len(common), \"rank_ic\": ic})\nic_table = pd.DataFrame(rows)"
+  },
+  {
+    "index": 3,
+    "language": "python",
+    "source": "import pandas as pd\nimport math\n\ndef per_period_icir(values):\n    x = pd.Series(values, dtype=\"float64\").replace(\n        [float(\"inf\"), float(\"-inf\")], float(\"nan\")).dropna()\n    if len(x) < 2 or x.nunique() <= 1:\n        return float(\"nan\")\n    sd = x.std(ddof=1)\n    return x.mean() / sd if math.isfinite(sd) and sd > 0 else float(\"nan\")\n\nprint(per_period_icir([-0.10, 0.02, 0.04, 0.06, 0.18]))  # 约0.4\nprint(per_period_icir([0.04, 0.04, 0.04]))               # 缺失：无离散程度"
+  },
+  {
+    "index": 4,
+    "language": "python",
+    "source": "import math\nimport pandas as pd\n\ndef ic_stats(values):\n    s = pd.Series(values, dtype=\"float64\").replace(\n        [float(\"inf\"), float(\"-inf\")], float(\"nan\")).dropna()  # 1. 有效日期\n    n = len(s)\n    mean = s.mean() if n else float(\"nan\")\n    sd = s.std(ddof=1) if n >= 2 else float(\"nan\")             # 2. 样本标准差\n    if n >= 2 and s.nunique() <= 1:\n        sd = 0.0                                             # 3. 常量显式处理\n    ratio = mean / sd if n >= 2 and math.isfinite(sd) and sd > 0 else float(\"nan\")\n    return {\"n\": n, \"mean_ic\": mean, \"sample_sd\": sd, \"icir\": ratio}\n\na = pd.Series([-0.10, 0.02, 0.04, 0.06, 0.18])                 # 4. 五个模拟IC\nb = 0.04 + 0.4 * (a - 0.04)                                  # 5. 保留均值、缩小偏差\nprint(pd.DataFrame({\"A\": ic_stats(a), \"B\": ic_stats(b)}).T.round(6))"
+  },
+  {
+    "index": 5,
+    "language": "python",
+    "source": "from itertools import permutations\nimport pandas as pd\n\nsample = pd.DataFrame({\n    \"symbol\": list(\"ABCDE\"),\n    \"factor\": [0.12, 0.04, -0.03, 0.08, 0.01],\n    \"future_return_20\": [0.05, -0.01, -0.04, 0.07, 0.02],\n})                                                           # 1. 明确模拟样本\nrx = sample[\"factor\"].rank(method=\"average\")\nry = sample[\"future_return_20\"].rank(method=\"average\")           # 2. 排名\nobserved = rx.corr(ry)                                        # 3. 观察到的秩相关\nnull_values = [rx.corr(pd.Series(p, index=rx.index))\n               for p in permutations(ry.tolist())]           # 4. 穷举120种配对\nextreme = sum(abs(value) >= abs(observed) - 1e-12\n              for value in null_values)                      # 5. 数值容差只防舍入\np_exact = extreme / len(null_values)                          # 6. 双侧绝对值定义\nprint(round(observed, 6), extreme, len(null_values), round(p_exact, 6))\n# 预期：0.8、16、120、0.133333"
+  },
+  {
+    "index": 6,
+    "language": "python",
+    "source": "import pandas as pd\n\nsample = pd.DataFrame({\n    \"symbol\": [f\"SIM{i:03d}\" for i in range(1, 11)],\n    \"mom20_score\": [-1.2, -0.9, -0.6, -0.3, -0.1, 0.1, 0.3, 0.6, 0.9, 1.2],\n    \"future_return_20\": [-0.04, 0.01, -0.02, 0.02, 0.00, 0.03, 0.01, 0.04, 0.03, 0.05],\n})                                                     # 1. 同日10只虚构股票\nq = pd.qcut(sample[\"mom20_score\"], q=5, labels=False, duplicates=\"drop\")\nif q.nunique() != 5:\n    raise ValueError(\"实际不足五组，应记录原因而非随意拆并列\")\nsample[\"quintile\"] = q + 1                             # 2. Q1低分，Q5高分\nsummary = sample.groupby(\"quintile\").agg(\n    mean_forward_return_20=(\"future_return_20\", \"mean\"),\n    n_stocks=(\"symbol\", \"count\"))                       # 3. 均值同时报告人数\nprint(summary)"
+  },
+  {
+    "index": 7,
+    "language": "python",
+    "source": "import pandas as pd\n\ndates = pd.bdate_range(\"2024-01-02\", periods=80)               # 1. 模拟网格，非A股日历\ngrid = pd.DataFrame({\"trade_date\": dates, \"position\": range(80)})\ngrid[\"label_end_position\"] = grid[\"position\"] + 20            # 2. 未来20期间隔终点\ngrid[\"factor_warmup_ready\"] = grid[\"position\"] >= 20          # 3. 忽略额外缺口的最好情况\nsplits = {\"develop\": (0, 40), \"validation\": (40, 60), \"test\": (60, 80)}\nfor name, (start, end) in splits.items():                     # 4. 半开区间[start,end)\n    belongs = grid[\"position\"].ge(start) & grid[\"position\"].lt(end)\n    mature = belongs & grid[\"label_end_position\"].lt(end)\n    xy_ready = mature & grid[\"factor_warmup_ready\"]\n    print(name, \"mature label dates:\", int(mature.sum()),\n          \"warm factor + mature label dates:\", int(xy_ready.sum()))\n# 预期：develop 20/0；validation 0/0；test 0/0"
+  },
+  {
+    "index": 9,
+    "language": "python",
+    "source": "from evaluation_lab import (\n    build_labelled_panel, calculate_daily_ic, summarize_ic,\n    quintile_analysis, split_audit,\n)\n\npanel, calendar = build_labelled_panel()             # 1. 复用第三讲，再添加未来标签\nic = calculate_daily_ic(panel)                     # 2. 同日共同配对，分别计算三因子IC\nsummary = summarize_ic(ic)                         # 3. 每期ICIR，不假定独立\nmembers, group_returns, group_mean, group_audit = quintile_analysis(panel)\nsplit_rows, split_summary = split_audit(panel, calendar)  # 4. 检查标签成熟与跨界\nprint(summary)\nprint(group_audit[\"status\"].value_counts())          # 5. 保留未能形成五组的原因\nprint(split_summary)"
+  },
+  {
+    "index": 11,
+    "language": "python",
+    "source": "import pandas as pd\n\nsample = pd.DataFrame({\"symbol\": list(\"ABCDE\"),\n    \"factor\": [0.12, 0.04, -0.03, 0.08, 0.01],\n    \"future_return_20\": [0.05, -0.01, -0.04, 0.07, 0.02]})\nsample[\"factor_rank\"] = sample[\"factor\"].rank(method=\"average\")\nsample[\"return_rank\"] = sample[\"future_return_20\"].rank(method=\"average\")\nsample[\"d2\"] = (sample[\"factor_rank\"] - sample[\"return_rank\"]) ** 2\nn = len(sample)\nrho = 1 - 6 * sample[\"d2\"].sum() / (n * (n * n - 1))  # 本例没有并列\nprint(sample[[\"symbol\", \"factor_rank\", \"return_rank\", \"d2\"]])\nprint(\"sum(d2) =\", sample[\"d2\"].sum(), \"Rank IC =\", rho)"
+  },
+  {
+    "index": 12,
+    "language": "python",
+    "source": "import pandas as pd\n\nx = pd.Series([1., 1., 2., 3., 4.])\ny = pd.Series([5., 4., 3., 2., 1.])\nrx = x.rank(method=\"average\")                       # 1. 前两个都取1.5\nry = y.rank(method=\"average\")\ncorrect = rx.corr(ry)                               # 2. 平均秩的Pearson相关\nn = len(x)\ninvalid_shortcut = 1 - 6 * ((rx - ry) ** 2).sum() / (n * (n * n - 1))\nprint(rx.tolist())\nprint(\"correct =\", round(correct, 6))\nprint(\"not applicable shortcut =\", round(invalid_shortcut, 6))"
+  },
+  {
+    "index": 13,
+    "language": "python",
+    "source": "import math\nimport pandas as pd\n\ndef safe_icir(values):\n    s = pd.Series(values, dtype=\"float64\").replace(\n        [float(\"inf\"), float(\"-inf\")], float(\"nan\")).dropna()\n    if len(s) < 2 or s.nunique() <= 1:             # 1. 信息不足或常量\n        return float(\"nan\")\n    sd = s.std(ddof=1)                              # 2. 样本标准差\n    return s.mean() / sd if math.isfinite(sd) and sd > 0 else float(\"nan\")\n\na = pd.Series([-0.10, 0.02, 0.04, 0.06, 0.18])\nprint(round(a.mean(), 6), round(a.std(ddof=1), 6), round(safe_icir(a), 6))\nprint(pd.isna(safe_icir([0.04] * 6)))                # True：保留缺失"
+  },
+  {
+    "index": 14,
+    "language": "python",
+    "source": "import pandas as pd\n\ngroups = pd.DataFrame({\"group\": [\"Q1\", \"Q2\", \"Q3\", \"Q4\", \"Q5\"],\n    \"mean_future_return_20\": [-0.01, 0.005, 0.002, 0.015, 0.007],\n    \"n\": [2, 1, 1, 1, 2]})\nspread = groups.loc[4, \"mean_future_return_20\"] - groups.loc[0, \"mean_future_return_20\"]\nprint(groups)\nprint(\"monotonic:\", groups[\"mean_future_return_20\"].is_monotonic_increasing)\nprint(\"Q5 minus Q1:\", f\"{spread:.2%}\", \"total stocks:\", groups[\"n\"].sum())"
+  }
+]

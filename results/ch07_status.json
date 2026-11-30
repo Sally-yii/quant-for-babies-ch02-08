@@ -1,0 +1,40 @@
+{
+  "chapter": 7,
+  "mode": "snapshot",
+  "notebook": "notebooks/ch07.snapshot.ipynb",
+  "original_cells": 5,
+  "executed_cells": 5,
+  "errors": [],
+  "mapping": [
+    {
+      "original_index": 3,
+      "executed_index": 4,
+      "source_sha256": "c7c3fb70429b3720205a3be0acef7cc0fada58324ccef6dc5b60ff3eeaab2494",
+      "markdown_notes_sha256": "0d3180a5fefb975f692a6ea4ced7a5bfb6f453f6c475b88d807385f2a6d9b7ee"
+    },
+    {
+      "original_index": 6,
+      "executed_index": 7,
+      "source_sha256": "1d4f5c29b80a02e559d1acb4921a1ac35dc9cc3cff1b50061d0240366a49042d",
+      "markdown_notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original_index": 8,
+      "executed_index": 10,
+      "source_sha256": "c8835d0b05f86500208ddfda0a8f3a356d953a379f0b60097246dd57a65a742b",
+      "markdown_notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original_index": 10,
+      "executed_index": 14,
+      "source_sha256": "2fc5f9087d2cb66b0f1955786c1e3b4dfd9778dad95865fb6c5aedeb797b52df",
+      "markdown_notes_sha256": "e80a8ef44a7605cb5468479065c68190df674b5b3a9a8766513b9bfcbec55f31"
+    },
+    {
+      "original_index": 12,
+      "executed_index": 17,
+      "source_sha256": "de37b2f99a5885c5ed0d77fb7711fdc78596ccb333fa91c4b3df135543ff187d",
+      "markdown_notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

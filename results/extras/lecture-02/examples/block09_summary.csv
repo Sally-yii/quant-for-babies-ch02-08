@@ -1,0 +1,3 @@
+symbol,n_obs,first_date,last_date,total_volume
+SIM001,2,2024-01-02,2024-01-03,220000
+SIM002,1,2024-01-02,2024-01-02,80000

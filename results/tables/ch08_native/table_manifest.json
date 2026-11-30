@@ -1,0 +1,77 @@
+[
+  {
+    "cell": 5,
+    "variable": "prices",
+    "path": "results/tables/ch08_native/cell005_prices.csv",
+    "shape": [
+      774,
+      5
+    ],
+    "sha256": "d754849bfed5ca82c1cfe503b87a188692cfb500a91b0d569f48040c635ad427"
+  },
+  {
+    "cell": 5,
+    "variable": "returns",
+    "path": "results/tables/ch08_native/cell005_returns.csv",
+    "shape": [
+      773,
+      5
+    ],
+    "sha256": "2aa2f6e1d27ac14e92dad59a15c65bd204ce19a1b398782e439ebc9c81e25bfd"
+  },
+  {
+    "cell": 8,
+    "variable": "corr",
+    "path": "results/tables/ch08_native/cell008_corr.csv",
+    "shape": [
+      5,
+      5
+    ],
+    "sha256": "474e556c15c39892914ba341d9be6f8ea68829b49f53bbea179037b8625d7758"
+  },
+  {
+    "cell": 8,
+    "variable": "pairs",
+    "path": "results/tables/ch08_native/cell008_pairs.csv",
+    "shape": [
+      10
+    ],
+    "sha256": "b1dc03fa0ac1c8ff8b862063f531711268eb8c14541b6946323c34fea730457f"
+  },
+  {
+    "cell": 14,
+    "variable": "port_returns",
+    "path": "results/tables/ch08_native/cell014_port_returns.csv",
+    "shape": [
+      773
+    ],
+    "sha256": "a23de61f465389bebfc38ea476c3469e72a9aaf95fd53b98b669c1757bda5e6a"
+  },
+  {
+    "cell": 14,
+    "variable": "comp",
+    "path": "results/tables/ch08_native/cell014_comp.csv",
+    "shape": [
+      5
+    ],
+    "sha256": "41037d7b526d4b251f9c8824dc86222c5036a3181a30adf8bfda9dd2dfa93b1e"
+  },
+  {
+    "cell": 17,
+    "variable": "equity_port",
+    "path": "results/tables/ch08_native/cell017_equity_port.csv",
+    "shape": [
+      773
+    ],
+    "sha256": "365d1f6208a7b9616f118b59750af64674621643521e602e70d6e0493e5cfaf4"
+  },
+  {
+    "cell": 17,
+    "variable": "equity_spy",
+    "path": "results/tables/ch08_native/cell017_equity_spy.csv",
+    "shape": [
+      773
+    ],
+    "sha256": "da314ca964fa1a17d94948125faec00a84fb8a87963929210028908add435ee3"
+  }
+]

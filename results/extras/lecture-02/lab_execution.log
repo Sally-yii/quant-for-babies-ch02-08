@@ -1,0 +1,19 @@
+{
+  "data_kind": "SIMULATION_ONLY_NOT_REAL_A_SHARE_RESULTS",
+  "raw_rows": 81,
+  "clean_rows": 73,
+  "quarantine_rows": 8,
+  "checks": {
+    "unique_symbol_date": true,
+    "no_missing_required_fields": true,
+    "sorted_by_symbol_date": true,
+    "per_stock_first_return_is_missing": true,
+    "row_accounting": true,
+    "pandas_sql_keys_nulls_values_match": true,
+    "ma5_warmup_boundary": true,
+    "ma20_warmup_boundary": true,
+    "momentum20_warmup_boundary": true,
+    "future_perturbation_preserves_past_features": true
+  },
+  "output": "C:\\Users\\Lenovo\\Documents\\Codex\\2026-11-06\\github-thresholdnnis-quant-for-babies-https\\outputs\\quant-for-babies-ch02-08\\results\\extras\\lecture-02\\lab"
+}

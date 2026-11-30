@@ -1,0 +1,13 @@
+trade_date,signal_date,symbol,side,requested_quantity,filled_quantity,status
+2024-02-01,2024-01-31,SIM001,buy,29600,29600,filled
+2024-02-01,2024-01-31,SIM006,buy,9200,9200,filled
+2024-02-01,2024-01-31,SIM007,buy,8200,0,synthetic_buy_blocked
+2024-03-01,2024-02-29,SIM001,sell,29600,0,synthetic_sell_blocked
+2024-03-01,2024-02-29,SIM006,sell,9200,9200,filled
+2024-03-01,2024-02-29,SIM002,buy,15100,15100,filled
+2024-03-01,2024-02-29,SIM007,buy,8500,7700,partial_cash_limit
+2024-03-01,2024-02-29,SIM008,buy,7200,0,cash_below_one_lot
+2024-04-01,2024-03-29,SIM001,sell,2900,2900,filled
+2024-04-01,2024-03-29,SIM002,sell,15100,15100,filled
+2024-04-01,2024-03-29,SIM007,buy,700,700,filled
+2024-04-01,2024-03-29,SIM008,buy,6800,6800,filled

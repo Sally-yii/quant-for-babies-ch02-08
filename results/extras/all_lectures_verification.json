@@ -1,0 +1,53 @@
+{
+  "upstream_files_hash_verified": 42,
+  "original_python_files": 12,
+  "classroom_coverage": [
+    {
+      "lecture": 1,
+      "python": 0,
+      "sql": 0
+    },
+    {
+      "lecture": 2,
+      "python": 12,
+      "sql": 8
+    },
+    {
+      "lecture": 3,
+      "python": 15,
+      "sql": 0
+    },
+    {
+      "lecture": 4,
+      "python": 13,
+      "sql": 0
+    },
+    {
+      "lecture": 5,
+      "python": 10,
+      "sql": 0
+    }
+  ],
+  "new_lab_runs": [
+    {
+      "lecture": 3,
+      "checks_passed": 16,
+      "figures": 2,
+      "csv_tables": 8
+    },
+    {
+      "lecture": 4,
+      "checks_passed": 19,
+      "figures": 5,
+      "csv_tables": 22
+    },
+    {
+      "lecture": 5,
+      "checks_passed": 22,
+      "figures": 5,
+      "csv_tables": 85
+    }
+  ],
+  "navigation_links_checked": 406,
+  "errors": []
+}

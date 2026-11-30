@@ -1,0 +1,9 @@
+raw_row_id,symbol,trade_date,open,high,low,close,volume,amount,adjustment,source,is_simulated,issue
+10,SIM001,2024-01-18 00:00:00,10.7,10.82,10.6,,11200,120064.0,raw,deterministic_simulation,1,missing_or_non_numeric;nonfinite_numeric
+19,SIM002,2024-01-24 00:00:00,20.91,21.03,20.81,,13600,284648.0,raw,deterministic_simulation,1,missing_or_non_numeric;nonfinite_numeric
+28,SIM002,,20.86,20.96,20.74,20.84,13500,281340.0,raw,deterministic_simulation,1,invalid_date
+32,SIM001,2024-01-11 00:00:00,10.44,10.54,10.32,10.42,10717,111494.0,raw,deterministic_simulation,1,conflicting_duplicate_key
+33,SIM001,2024-01-11 00:00:00,10.44,10.54,10.32,10.42,10700,111494.0,raw,deterministic_simulation,1,conflicting_duplicate_key
+40,SIM001,2024-01-19 00:00:00,10.83,1.0,10.71,10.81,11300,122153.0,raw,deterministic_simulation,1,invalid_ohlc
+52,SIM001,2024-01-09,10.26,10.36,10.14,10.24,10500,107520.0,raw,deterministic_simulation,1,exact_duplicate
+80,SIM001,2024-01-22 00:00:00,10.88,11.0,10.78,10.9,-100,124260.0,raw,deterministic_simulation,1,negative_activity

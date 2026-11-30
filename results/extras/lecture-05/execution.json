@@ -1,0 +1,11 @@
+{
+  "lecture": 5,
+  "lab": "extras/lecture-05/backtest_lab.py",
+  "plot": "extras/lecture-05/plot_backtest.py",
+  "notebook": "notebooks/extra05.executed.ipynb",
+  "checks_passed": 22,
+  "all_checks_passed": true,
+  "png_figures": 5,
+  "executed_cells": 4,
+  "errors": []
+}

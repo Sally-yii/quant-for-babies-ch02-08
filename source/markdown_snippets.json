@@ -1,0 +1,58 @@
+[
+  {
+    "chapter": 2,
+    "cell": 10,
+    "language": "python",
+    "source": "df['日收益率'] = df['Close'].pct_change()\n",
+    "kind": "executable Python"
+  },
+  {
+    "chapter": 3,
+    "cell": 8,
+    "language": "python",
+    "source": "df['MA5'] = df['Close'].rolling(5).mean()\n",
+    "kind": "executable Python"
+  },
+  {
+    "chapter": 3,
+    "cell": 16,
+    "language": "text",
+    "source": "如果 MA5 > MA20:\n    持有 / 买入\n否则:\n    空仓 / 卖出\n",
+    "kind": "explanatory text/pseudocode"
+  },
+  {
+    "chapter": 4,
+    "cell": 5,
+    "language": "text",
+    "source": "今天收盘算信号 → 明天按信号交易（避免「偷看未来」）\nMA5 > MA20  → 明天 position = 1\n否则        → 明天 position = 0\n",
+    "kind": "explanatory text/pseudocode"
+  },
+  {
+    "chapter": 5,
+    "cell": 1,
+    "language": "",
+    "source": "现象 → 问题 → 直觉 → 代码 → 可视化 → 公式 → 验证 → 思考\n",
+    "kind": "explanatory text/pseudocode"
+  },
+  {
+    "chapter": 5,
+    "cell": 5,
+    "language": "",
+    "source": "100 → 105 → 110 → 115 → 120\n",
+    "kind": "explanatory text/pseudocode"
+  },
+  {
+    "chapter": 5,
+    "cell": 5,
+    "language": "",
+    "source": "100 → 80 → 130 → 70 → 120\n",
+    "kind": "explanatory text/pseudocode"
+  },
+  {
+    "chapter": 5,
+    "cell": 13,
+    "language": "python",
+    "source": "df['return'] = df['Close'].pct_change()\n",
+    "kind": "executable Python"
+  }
+]

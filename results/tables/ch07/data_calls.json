@@ -1,0 +1,9 @@
+[
+  {
+    "symbol": "AAPL",
+    "source": "Eastmoney qfq snapshot",
+    "rows": 1281,
+    "start": "2021-10-01",
+    "end": "2026-11-06"
+  }
+]

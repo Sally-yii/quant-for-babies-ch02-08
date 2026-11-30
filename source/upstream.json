@@ -1,0 +1,157 @@
+{
+  "repository": "ThreshoLdnnis/Quant-for-babies",
+  "commit": "f49f559765eef0fd09391484d39e8a8ac7bcd901",
+  "retrieved_date": "2026-11-08",
+  "files": [
+    {
+      "path": "LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bd4b669e71254c372fa783db641797f566a23e5b",
+      "size": 1059,
+      "url": "https://api.github.com/repos/ThreshoLdnnis/Quant-for-babies/git/blobs/bd4b669e71254c372fa783db641797f566a23e5b",
+      "local": "LICENSE"
+    },
+    {
+      "path": "assets/interactive/beta-demo.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8799839a002acae40c55b91550f8e63673492ad2",
+      "size": 59397,
+      "url": "https://api.github.com/repos/ThreshoLdnnis/Quant-for-babies/git/blobs/8799839a002acae40c55b91550f8e63673492ad2",
+      "local": "interactive/beta-demo.html"
+    },
+    {
+      "path": "assets/interactive/daily-return-demo.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cb4c5e5945cbc3ed65ae971b90c7720991232b13",
+      "size": 22497,
+      "url": "https://api.github.com/repos/ThreshoLdnnis/Quant-for-babies/git/blobs/cb4c5e5945cbc3ed65ae971b90c7720991232b13",
+      "local": "interactive/daily-return-demo.html"
+    },
+    {
+      "path": "assets/interactive/population-variance-demo.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "78399d33a5a35d481ecc63a3dbc29737824e85fa",
+      "size": 16450,
+      "url": "https://api.github.com/repos/ThreshoLdnnis/Quant-for-babies/git/blobs/78399d33a5a35d481ecc63a3dbc29737824e85fa",
+      "local": "interactive/population-variance-demo.html"
+    },
+    {
+      "path": "assets/interactive/sharpe-ratio-demo.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "13d9e229cb6f81685ef195bd65df6c7b2d7ca66d",
+      "size": 60187,
+      "url": "https://api.github.com/repos/ThreshoLdnnis/Quant-for-babies/git/blobs/13d9e229cb6f81685ef195bd65df6c7b2d7ca66d",
+      "local": "interactive/sharpe-ratio-demo.html"
+    },
+    {
+      "path": "assets/interactive/std-dev-demo.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5b0efdfa8b38260913ffbe89b3ed5d7e47705ed3",
+      "size": 16938,
+      "url": "https://api.github.com/repos/ThreshoLdnnis/Quant-for-babies/git/blobs/5b0efdfa8b38260913ffbe89b3ed5d7e47705ed3",
+      "local": "interactive/std-dev-demo.html"
+    },
+    {
+      "path": "assets/interactive/variance-formulas-demo.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7b445f4e46d2a38331f4cd2d2fbd5db248cf69ab",
+      "size": 38050,
+      "url": "https://api.github.com/repos/ThreshoLdnnis/Quant-for-babies/git/blobs/7b445f4e46d2a38331f4cd2d2fbd5db248cf69ab",
+      "local": "interactive/variance-formulas-demo.html"
+    },
+    {
+      "path": "notebooks/phase1_intro/02_你的第一个量化实验.ipynb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1df258ab4d986bd2a553cb604ddaf497d0c493ec",
+      "size": 579178,
+      "url": "https://api.github.com/repos/ThreshoLdnnis/Quant-for-babies/git/blobs/1df258ab4d986bd2a553cb604ddaf497d0c493ec",
+      "chapter": 2,
+      "local": "source/ch02.original.ipynb"
+    },
+    {
+      "path": "notebooks/phase1_intro/03_移动平均线策略.ipynb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6cf8787d28b9ba398b9397bed58aba70df394e38",
+      "size": 783886,
+      "url": "https://api.github.com/repos/ThreshoLdnnis/Quant-for-babies/git/blobs/6cf8787d28b9ba398b9397bed58aba70df394e38",
+      "chapter": 3,
+      "local": "source/ch03.original.ipynb"
+    },
+    {
+      "path": "notebooks/phase1_intro/04_策略回测.ipynb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e0c3f12496622ba5d858cc04b970aa4fa79b8b30",
+      "size": 498407,
+      "url": "https://api.github.com/repos/ThreshoLdnnis/Quant-for-babies/git/blobs/e0c3f12496622ba5d858cc04b970aa4fa79b8b30",
+      "chapter": 4,
+      "local": "source/ch04.original.ipynb"
+    },
+    {
+      "path": "notebooks/phase2_intro/01_理解波动率.ipynb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c22ff28417cec5b685dc3627b6cbfb6e5c80c3d1",
+      "size": 527266,
+      "url": "https://api.github.com/repos/ThreshoLdnnis/Quant-for-babies/git/blobs/c22ff28417cec5b685dc3627b6cbfb6e5c80c3d1",
+      "chapter": 5,
+      "local": "source/ch05.original.ipynb"
+    },
+    {
+      "path": "notebooks/phase2_intro/02_夏普比率与Beta.ipynb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a2d5d30bbada883712a7a853ef4939abea171b5d",
+      "size": 94616,
+      "url": "https://api.github.com/repos/ThreshoLdnnis/Quant-for-babies/git/blobs/a2d5d30bbada883712a7a853ef4939abea171b5d",
+      "chapter": 6,
+      "local": "source/ch06.original.ipynb"
+    },
+    {
+      "path": "notebooks/phase2_intro/03_最大回撤与仓位管理.ipynb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9fe41c944fafabf7d4c39e10b64e38fa965c9a7d",
+      "size": 299424,
+      "url": "https://api.github.com/repos/ThreshoLdnnis/Quant-for-babies/git/blobs/9fe41c944fafabf7d4c39e10b64e38fa965c9a7d",
+      "chapter": 7,
+      "local": "source/ch07.original.ipynb"
+    },
+    {
+      "path": "notebooks/phase2_intro/04_多标的组合与相关性.ipynb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5b25102c784981898456137156f217222baac29a",
+      "size": 228513,
+      "url": "https://api.github.com/repos/ThreshoLdnnis/Quant-for-babies/git/blobs/5b25102c784981898456137156f217222baac29a",
+      "chapter": 8,
+      "local": "source/ch08.original.ipynb"
+    },
+    {
+      "path": "notebooks/phase1_intro/01_什么是量化金融.ipynb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f794e996f0ab232dd185dc2f61b61f80d990b0b9",
+      "size": 1201669,
+      "chapter": 1,
+      "local": "source/ch01.original.ipynb"
+    },
+    {
+      "path": "assets/interactive/brownian-random-walk.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a1eea330595270be220c3b60f0dbbcdae5386704",
+      "size": 24960,
+      "local": "interactive/brownian-random-walk.html"
+    }
+  ]
+}
